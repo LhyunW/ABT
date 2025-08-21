@@ -1,0 +1,426 @@
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\Define\Define_System_Link.xml
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\Schedule\Define_Recipe.xml
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\Define\Define_System_Setting.xml
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\ABTProV2.exe.config
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\ABTProV2.exe
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\ABTProV2.pdb
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\MinTech.Device.ZIM.dll
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\Multimedia.dll
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\ScottPlot.dll
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\ScottPlot.WinForms.dll
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\System.Drawing.Common.dll
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\System.ValueTuple.dll
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\MinTech.Device.ZIM.pdb
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\Multimedia.pdb
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\ScottPlot.xml
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\System.ValueTuple.xml
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABTProV2.csproj.AssemblyReference.cache
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmInput_Text.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmRecipe.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmSplash.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmSystem_Link.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmSystem_Setting.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmEMG_Msg.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmError_Clear.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmRecipe_View.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmMDBC_CAN.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.Mainframe.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmRecipe_List.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.Properties.Resources.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.ucBodePLot.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.ucNyquistPlot.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.ucBoard_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.ucChannel_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABTProV2.csproj.GenerateResource.cache
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABTProV2.csproj.CoreCompileInputs.cache
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABTProV2.csproj.CopyComplete
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABTProV2.exe
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABTProV2.pdb
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\Define\Define_System_Link.xml
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\Define\Define_System_Setting.xml
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\Schedule\Define_Recipe.xml
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\ABTProV2.exe.config
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\ABTProV2.exe
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\ABTProV2.pdb
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\MinTech.Device.ZIM.dll
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\Multimedia.dll
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\ScottPlot.dll
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\ScottPlot.WinForms.dll
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\System.Drawing.Common.dll
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\System.ValueTuple.dll
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\MinTech.Device.ZIM.pdb
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\Multimedia.pdb
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\ScottPlot.xml
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\bin\Debug\System.ValueTuple.xml
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABTProV2.csproj.AssemblyReference.cache
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.frmGraph_RealTime_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.frmInput_Text.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.frmRecipe.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.frmSplash.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.frmSystem_Link.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.frmSystem_Setting.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.frmEMG_Msg.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.frmError_Clear.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.frmGraph_Realtime.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.frmRecipe_View.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.frmMDBC_CAN.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.Mainframe.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.frmRecipe_List.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.Properties.Resources.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.ucBodePLot.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.ucNyquistPlot.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.ucBoard_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABT.ucChannel_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABTProV2.csproj.GenerateResource.cache
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABTProV2.csproj.CoreCompileInputs.cache
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABTProV2.csproj.CopyComplete
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABTProV2.exe
+D:\02. Project\03. ABT\02. Source\ABT_20220831\ABT\obj\Debug\ABTProV2.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmGraph_RealTime_Set.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmInput_Text.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmRecipe.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmSplash.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmSystem_Link.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmSystem_Setting.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmEMG_Msg.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmError_Clear.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmGraph_Realtime.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmRecipe_View.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmMDBC_CAN.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmAUX_Set.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmAUX_Use_Set.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.Mainframe.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmRecipe_List.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.Properties.Resources.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.ucBodePLot.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.ucNyquistPlot.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.ucBoard_Status.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.ucChannel_Status.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABTProV2.csproj.GenerateResource.cache
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABTProV2.csproj.CoreCompileInputs.cache
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABTProV2.exe
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABTProV2.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\Define\Define_System_Link.xml
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\Define\Define_AUX_Set.xml
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\Define\Define_System_Setting.xml
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\Schedule\Define_Recipe.xml
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\ABTProV2.exe.config
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\ABTProV2.exe
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\ABTProV2.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\MinTech.Device.ZIM.dll
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\Multimedia.dll
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\ScottPlot.dll
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\ScottPlot.WinForms.dll
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\System.Drawing.Common.dll
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\System.ValueTuple.dll
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\MinTech.Device.ZIM.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\Multimedia.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\ScottPlot.xml
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\System.ValueTuple.xml
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABTProV2.csproj.CopyComplete
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABTProV2.csprojAssemblyReference.cache
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\Define\Define_System_Link.xml
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\Define\Define_AUX_Set.xml
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\Schedule\Define_Recipe.xml
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\Define\Define_System_Setting.xml
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\ABTProV2.exe.config
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\ABTProV2.exe
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\ABTProV2.pdb
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\MinTech.Device.ZIM.dll
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\Multimedia.dll
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\ScottPlot.dll
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\ScottPlot.WinForms.dll
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\System.Drawing.Common.dll
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\System.ValueTuple.dll
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\MinTech.Device.ZIM.pdb
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\Multimedia.pdb
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\ScottPlot.xml
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\bin\Debug\System.ValueTuple.xml
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmGraph_RT_Cycler_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmInput_Text.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmRecipe.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmSplash.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmSystem_Link.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmSystem_Setting.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmEMG_Msg.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmError_Clear.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmGraph_RT_Cycler.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmRecipe_View.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmMDBC_CAN.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmAUX_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmAUX_Use_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmGraph_RT_ACIA.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.Mainframe.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.frmRecipe_List.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.Properties.Resources.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.ucBodePLot.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.ucNyquistPlot.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.ucBoard_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABT.ucChannel_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABTProV2.csproj.GenerateResource.cache
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABTProV2.csproj.CoreCompileInputs.cache
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABTProV2.csproj.CopyComplete
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABTProV2.exe
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABTProV2.pdb
+D:\02. Project\03. ABT\02. Source\ABT_20221109\ABT\obj\Debug\ABTProV2.csproj.AssemblyReference.cache
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\Define\Define_System_Link.xml
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\Define\Define_AUX_Set.xml
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\Schedule\Define_Recipe.xml
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\Define\Define_System_Setting.xml
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\ABTProV2.exe.config
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\ABTProV2.exe
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\ABTProV2.pdb
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\MinTech.Device.ZIM.dll
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\Multimedia.dll
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\ScottPlot.dll
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\ScottPlot.WinForms.dll
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\System.Drawing.Common.dll
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\System.ValueTuple.dll
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\MinTech.Device.ZIM.pdb
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\Multimedia.pdb
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\ScottPlot.xml
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\bin\Debug\System.ValueTuple.xml
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABTProV2.csproj.AssemblyReference.cache
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmAbout.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmGraph_RT_Cycler_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmInput_Text.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmRecipe.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmSplash.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmSystem_Link.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmSystem_Setting.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmEMG_Msg.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmError_Clear.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmGraph_RT_Cycler.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmRecipe_View.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmMDBC_CAN.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmAUX_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmAUX_Use_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmGraph_RT_ACIA.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmCH_Status_Popup.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.Mainframe.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.frmRecipe_List.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.Properties.Resources.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.ucBodePLot.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.ucNyquistPlot.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.ucBoard_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABT.ucChannel_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABTProV2.csproj.GenerateResource.cache
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABTProV2.csproj.CoreCompileInputs.cache
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABTProV2.csproj.CopyComplete
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABTProV2.exe
+D:\02. Project\03. ABT\02. Source\ABT_Baik_20230130\ABT\obj\Debug\ABTProV2.pdb
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\bin\Debug\Define\Define_AUX_Set.xml
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmAbout.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmGraph_RT_Cycler_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmGraph_RT_Cycler.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmAUX_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmAUX_Use_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmGraph_RT_ACIA.resources
+D:\02. Project\03. ABT\02. Source\ABT_Baik\ABT\obj\Debug\ABT.frmCH_Status_Popup.resources
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\Define\Define_System_Link.xml
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\Define\Define_AUX_Set.xml
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\Schedule\Define_Recipe.xml
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\Define\Define_System_Setting.xml
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\ABTProV2.exe.config
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\ABTProV2.exe
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\ABTProV2.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\MinTech.Device.ZIM.dll
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\Multimedia.dll
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\ScottPlot.dll
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\ScottPlot.WinForms.dll
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\System.Drawing.Common.dll
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\System.ValueTuple.dll
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\MinTech.Device.ZIM.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\Multimedia.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\ScottPlot.xml
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\System.ValueTuple.xml
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmAbout.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmGraph_RT_Cycler_Set.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmInput_Text.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmRecipe.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmSplash.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmSystem_Link.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmSystem_Setting.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmEMG_Msg.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmError_Clear.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmGraph_RT_Cycler.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmRecipe_View.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmMDBC_CAN.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmAUX_Set.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmAUX_Use_Set.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmGraph_RT_ACIA.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmCH_Status_Popup.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.Mainframe.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmRecipe_List.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.Properties.Resources.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.ucBodePLot.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.ucNyquistPlot.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.ucBoard_Status.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.ucChannel_Status.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABTProV2.csproj.GenerateResource.cache
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABTProV2.csproj.CoreCompileInputs.cache
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABTProV2.csproj.CopyComplete
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABTProV2.exe
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABTProV2.pdb
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\Define\Define_AUX_Set.xml
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\Schedule\Define_Recipe.xml
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\Define\Define_System_Link.xml
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\Language\Define_Language.xml
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\Define\Define_System_Setting.xml
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\ABTProV2.exe.config
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\ABTProV2.exe
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\ABTProV2.pdb
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\MinTech.Device.ZIM.dll
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\Multimedia.dll
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\ScottPlot.dll
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\ScottPlot.WinForms.dll
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\System.Drawing.Common.dll
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\System.ValueTuple.dll
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\MinTech.Device.ZIM.pdb
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\Multimedia.pdb
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\ScottPlot.xml
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\bin\Debug\System.ValueTuple.xml
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABTProV2.csproj.AssemblyReference.cache
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmAbout.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmGraph_RT_Cycler_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmInput_Text.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmRecipe.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmSplash.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmSystem_Link.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmSystem_Setting.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmEMG_Msg.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmError_Clear.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmGraph_RT_Cycler.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmRecipe_View.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmMDBC_CAN.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmAUX_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmAUX_Use_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmGraph_RT_ACIA.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmCH_Status_Popup.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmSimpleCycle.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.Mainframe.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.frmRecipe_List.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.Properties.Resources.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.ucBodePLot.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.ucNyquistPlot.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.ucBoard_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABT.ucChannel_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABTProV2.csproj.GenerateResource.cache
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABTProV2.csproj.CoreCompileInputs.cache
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABTProV2.csproj.CopyComplete
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABTProV2.exe
+D:\02. Project\03. ABT\02. Source\ABT_0410\ABT\obj\Debug\ABTProV2.pdb
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\Define\Define_System_Link.xml
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\Define\Define_AUX_Set.xml
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\Language\Define_Language.xml
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\Schedule\Define_Recipe.xml
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\Define\Define_System_Setting.xml
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\ABTProV2.exe.config
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\ABTProV2.exe
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\ABTProV2.pdb
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\MinTech.Device.ZIM.dll
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\Multimedia.dll
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\ScottPlot.dll
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\ScottPlot.WinForms.dll
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\System.Drawing.Common.dll
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\System.ValueTuple.dll
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\MinTech.Device.ZIM.pdb
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\Multimedia.pdb
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\ScottPlot.xml
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\System.ValueTuple.xml
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmAbout.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmGraph_RT_Cycler_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmInput_Text.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmMDBC_CAN.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmRecipe.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmSplash.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmSystem_Link.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmSystem_Setting.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmEMG_Msg.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmError_Clear.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmGraph_RT_Cycler.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmRecipe_View.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmMDBC_CAN_Safety.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmAUX_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmAUX_Use_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmGraph_RT_ACIA.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmCH_Status_Popup.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmSimpleCycle.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.Mainframe.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmRecipe_List.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.Properties.Resources.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.ucBodePLot.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.ucNyquistPlot.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.ucBoard_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.ucChannel_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABTProV2.csproj.GenerateResource.cache
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABTProV2.csproj.CoreCompileInputs.cache
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABTProV2.csproj.CopyComplete
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABTProV2.exe
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABTProV2.pdb
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABTProV2.csproj.AssemblyReference.cache
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmAUX_Source_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmCAN_Source_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.PseudoDataMaker.resources
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\Language\Define_Language.xml
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.PseudoDataMaker.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmMDBC_CAN_Safety.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmAUX_Source_Set.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmCAN_Source_Set.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmSimpleCycle.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABTProV2.csprojAssemblyReference.cache
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\Define\Define_System_Link.xml
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\Define\Define_AUX_Set.xml
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\Language\Define_Language.xml
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\Schedule\Define_Recipe.xml
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\Define\Define_System_Setting.xml
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\ABTProV2.exe.config
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\ABTProV2.exe
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\MinTech.Device.ZIM.dll
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\Multimedia.dll
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\ScottPlot.dll
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\ScottPlot.WinForms.dll
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\System.Drawing.Common.dll
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\System.ValueTuple.dll
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\MinTech.Device.ZIM.pdb
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\Multimedia.pdb
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\ScottPlot.xml
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\System.ValueTuple.xml
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABTProV2.csproj.AssemblyReference.cache
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.PseudoDataMaker.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmAbout.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmGraph_RT_Cycler_Set.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmInput_Text.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmMDBC_CAN.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmRecipe.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmSplash.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmSystem_Link.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmSystem_Setting.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmEMG_Msg.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmError_Clear.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmGraph_RT_Cycler.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmRecipe_View.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmMDBC_CAN_Safety.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmAUX_Set.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmAUX_Use_Set.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmGraph_RT_ACIA.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmCH_Status_Popup.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmAUX_Source_Set.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmCAN_Source_Set.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmSimpleCycle.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.Mainframe.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.frmRecipe_List.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.Properties.Resources.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.ucBodePLot.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.ucNyquistPlot.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.ucBoard_Status.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABT.ucChannel_Status.resources
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABTProV2.csproj.GenerateResource.cache
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABTProV2.csproj.CoreCompileInputs.cache
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABTProV2.csproj.Up2Date
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABTProV2.exe
+D:\source\ABT\ABT_20230515\ABT\obj\Debug\ABTProV2.pdb
+D:\source\ABT\ABT_20230515\ABT\bin\Debug\ABTProV2.pdb

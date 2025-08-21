@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<frmError_Clear>
+		<CtrlType>Form</CtrlType>
+		<CtrlName>frmError_Clear</CtrlName>
+		<CtrlText>ABT - 오류 해제</CtrlText>
+		<CtrlKOR>ABT - 오류 해제</CtrlKOR>
+		<CtrlENG>ABTProV2 - Alarm Management</CtrlENG>
+		<CtrlCHN>ABTProV2 - Alarm Management</CtrlCHN>
+	</frmError_Clear>
+	<frmError_Clear>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Text</CtrlName>
+		<CtrlText>Alarm을 초기화 할 채널을 선택하여 주세요.</CtrlText>
+		<CtrlKOR>Alarm을 초기화 할 채널을 선택하여 주세요.</CtrlKOR>
+		<CtrlENG>Please choose the channel to clear alarm.</CtrlENG>
+		<CtrlCHN>Please choose the channel to clear alarm.</CtrlCHN>
+	</frmError_Clear>
+	<frmError_Clear>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Use</CtrlName>
+		<CtrlText>선택</CtrlText>
+		<CtrlKOR>선택</CtrlKOR>
+		<CtrlENG>Set</CtrlENG>
+		<CtrlCHN>Set</CtrlCHN>
+	</frmError_Clear>
+	<frmError_Clear>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_CH_No</CtrlName>
+		<CtrlText>채널 번호</CtrlText>
+		<CtrlKOR>채널 번호</CtrlKOR>
+		<CtrlENG>Channel</CtrlENG>
+		<CtrlCHN>Channel</CtrlCHN>
+	</frmError_Clear>
+	<frmError_Clear>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Code</CtrlName>
+		<CtrlText>알람 코드</CtrlText>
+		<CtrlKOR>알람 코드</CtrlKOR>
+		<CtrlENG>Alarm code</CtrlENG>
+		<CtrlCHN>Alarm code</CtrlCHN>
+	</frmError_Clear>
+	<frmError_Clear>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Description</CtrlName>
+		<CtrlText>알람 내용</CtrlText>
+		<CtrlKOR>알람 내용</CtrlKOR>
+		<CtrlENG>Alarm content</CtrlENG>
+		<CtrlCHN>Alarm content</CtrlCHN>
+	</frmError_Clear>
+	<frmError_Clear>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Cancel</CtrlName>
+		<CtrlText>알람 해지</CtrlText>
+		<CtrlKOR>알람 해지</CtrlKOR>
+		<CtrlENG>Clear Alarm</CtrlENG>
+		<CtrlCHN>Clear Alarm</CtrlCHN>
+	</frmError_Clear>
+	<frmError_Clear>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Accept</CtrlName>
+		<CtrlText>닫  기</CtrlText>
+		<CtrlKOR>닫  기</CtrlKOR>
+		<CtrlENG>Close</CtrlENG>
+		<CtrlCHN>Close</CtrlCHN>
+	</frmError_Clear>
+</Language_Set>

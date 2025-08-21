@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<ucChannel_Status>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>gb_ChannelStatus</CtrlName>
+		<CtrlText>채널 상태</CtrlText>
+		<CtrlKOR>채널 상태</CtrlKOR>
+		<CtrlENG>Channel Status View</CtrlENG>
+		<CtrlCHN>Channel Status View</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_No</CtrlName>
+		<CtrlText>채널 상태</CtrlText>
+		<CtrlKOR>채널</CtrlKOR>
+		<CtrlENG>No.</CtrlENG>
+		<CtrlCHN>No.</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_StepNo</CtrlName>
+		<CtrlText>Step</CtrlText>
+		<CtrlKOR>Step</CtrlKOR>
+		<CtrlENG>Step</CtrlENG>
+		<CtrlCHN>Step</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_Type</CtrlName>
+		<CtrlText>작업 Type</CtrlText>
+		<CtrlKOR>작업 Type</CtrlKOR>
+		<CtrlENG>Type</CtrlENG>
+		<CtrlCHN>Type</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_Mode</CtrlName>
+		<CtrlText>작업 Mode</CtrlText>
+		<CtrlKOR>작업 Mode</CtrlKOR>
+		<CtrlENG>Mode</CtrlENG>
+		<CtrlCHN>Mode</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_Code</CtrlName>
+		<CtrlText>상태 Code</CtrlText>
+		<CtrlKOR>상태 Code</CtrlKOR>
+		<CtrlENG>Status</CtrlENG>
+		<CtrlCHN>Status</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_StepTime</CtrlName>
+		<CtrlText>Step 진행 시간</CtrlText>
+		<CtrlKOR>Step 진행 시간</CtrlKOR>
+		<CtrlENG>Step Time</CtrlENG>
+		<CtrlCHN>Step Time</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_TotalTime</CtrlName>
+		<CtrlText>전체 진행 시간</CtrlText>
+		<CtrlKOR>전체 진행 시간</CtrlKOR>
+		<CtrlENG>Total Time</CtrlENG>
+		<CtrlCHN>Total Time</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_Volt</CtrlName>
+		<CtrlText>전압(V)</CtrlText>
+		<CtrlKOR>전압(V)</CtrlKOR>
+		<CtrlENG>Voltage (V)</CtrlENG>
+		<CtrlCHN>Voltage (V)</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_Curr</CtrlName>
+		<CtrlText>전류(A)</CtrlText>
+		<CtrlKOR>전류(A)</CtrlKOR>
+		<CtrlENG>Current (A)</CtrlENG>
+		<CtrlCHN>Current (A)</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_Capa</CtrlName>
+		<CtrlText>용량(Ah)</CtrlText>
+		<CtrlKOR>용량(Ah)</CtrlKOR>
+		<CtrlENG>Capacity (Ah)</CtrlENG>
+		<CtrlCHN>Capacity (Ah)</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_Energy</CtrlName>
+		<CtrlText>Energy(wh)</CtrlText>
+		<CtrlKOR>Energy(Wh)</CtrlKOR>
+		<CtrlENG>Energy(Wh)</CtrlENG>
+		<CtrlCHN>Energy(Wh)</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_Power</CtrlName>
+		<CtrlText>Power(W)</CtrlText>
+		<CtrlKOR>Power(W)</CtrlKOR>
+		<CtrlENG>Power(W)</CtrlENG>
+		<CtrlCHN>Power(W)</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_WorkName</CtrlName>
+		<CtrlText>스케쥴명</CtrlText>
+		<CtrlKOR>스케쥴명</CtrlKOR>
+		<CtrlENG>Schedule Name</CtrlENG>
+		<CtrlCHN>Schedule Name</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_ScheName</CtrlName>
+		<CtrlText>작업명</CtrlText>
+		<CtrlKOR>작업명</CtrlKOR>
+		<CtrlENG>Work Name</CtrlENG>
+		<CtrlCHN>Work Name</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Ch_MUX</CtrlName>
+		<CtrlText>MUX</CtrlText>
+		<CtrlKOR>MUX</CtrlKOR>
+		<CtrlENG>MUX</CtrlENG>
+		<CtrlCHN>MUX</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>TabPage</CtrlType>
+		<CtrlName>tp_Pattern</CtrlName>
+		<CtrlText>Pattern</CtrlText>
+		<CtrlKOR>Pattern</CtrlKOR>
+		<CtrlENG>Pattern</CtrlENG>
+		<CtrlCHN>Pattern</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_H_Step</CtrlName>
+		<CtrlText>Step</CtrlText>
+		<CtrlKOR>Step</CtrlKOR>
+		<CtrlENG>Step</CtrlENG>
+		<CtrlCHN>Step</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_H_Type</CtrlName>
+		<CtrlText>Type</CtrlText>
+		<CtrlKOR>Type</CtrlKOR>
+		<CtrlENG>Type</CtrlENG>
+		<CtrlCHN>Type</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_H_Mode</CtrlName>
+		<CtrlText>Mode</CtrlText>
+		<CtrlKOR>Mode</CtrlKOR>
+		<CtrlENG>Mode</CtrlENG>
+		<CtrlCHN>Mode</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_H_Ref</CtrlName>
+		<CtrlText>A/W/Q</CtrlText>
+		<CtrlKOR>A/W/Q</CtrlKOR>
+		<CtrlENG>A/W/Q</CtrlENG>
+		<CtrlCHN>A/W/Q</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_H_Time</CtrlName>
+		<CtrlText>Sec</CtrlText>
+		<CtrlKOR>Sec</CtrlKOR>
+		<CtrlENG>Sec</CtrlENG>
+		<CtrlCHN>Sec</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>TabPage</CtrlType>
+		<CtrlName>tp_AUX</CtrlName>
+		<CtrlText>AUX</CtrlText>
+		<CtrlKOR>AUX</CtrlKOR>
+		<CtrlENG>AUX</CtrlENG>
+		<CtrlCHN>AUX</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_H_A_No</CtrlName>
+		<CtrlText>No.</CtrlText>
+		<CtrlKOR>No.</CtrlKOR>
+		<CtrlENG>No.</CtrlENG>
+		<CtrlCHN>No.</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_H_A_Name</CtrlName>
+		<CtrlText>AUX Name</CtrlText>
+		<CtrlKOR>AUX Name</CtrlKOR>
+		<CtrlENG>AUX Name</CtrlENG>
+		<CtrlCHN>AUX Name</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_H_A_Lower</CtrlName>
+		<CtrlText>하한</CtrlText>
+		<CtrlKOR>하한</CtrlKOR>
+		<CtrlENG>Min.</CtrlENG>
+		<CtrlCHN>Min.</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_H_A_Upper</CtrlName>
+		<CtrlText>상한</CtrlText>
+		<CtrlKOR>상한</CtrlKOR>
+		<CtrlENG>Max.</CtrlENG>
+		<CtrlCHN>Max.</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_H_A_Value</CtrlName>
+		<CtrlText>Value</CtrlText>
+		<CtrlKOR>Value</CtrlKOR>
+		<CtrlENG>Value</CtrlENG>
+		<CtrlCHN>Value</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>TabPage</CtrlType>
+		<CtrlName>tp_CAN</CtrlName>
+		<CtrlText>CAN</CtrlText>
+		<CtrlKOR>CAN</CtrlKOR>
+		<CtrlENG>CAN</CtrlENG>
+		<CtrlCHN>CAN</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_H_C_No</CtrlName>
+		<CtrlText>No.</CtrlText>
+		<CtrlKOR>No.</CtrlKOR>
+		<CtrlENG>No.</CtrlENG>
+		<CtrlCHN>No.</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_H_C_Name</CtrlName>
+		<CtrlText>CAN Name</CtrlText>
+		<CtrlKOR>CAN Name</CtrlKOR>
+		<CtrlENG>CAN Name</CtrlENG>
+		<CtrlCHN>CAN Name</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_H_C_Value</CtrlName>
+		<CtrlText>Value</CtrlText>
+		<CtrlKOR>Value</CtrlKOR>
+		<CtrlENG>Value</CtrlENG>
+		<CtrlCHN>Value</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>cms_bt_WorkStart</CtrlName>
+		<CtrlText>작업 Start</CtrlText>
+		<CtrlKOR>작업 시작</CtrlKOR>
+		<CtrlENG>Start</CtrlENG>
+		<CtrlCHN>Start</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>cms_bt_WorkStop</CtrlName>
+		<CtrlText>작업 Stop</CtrlText>
+		<CtrlKOR>작업 중단</CtrlKOR>
+		<CtrlENG>Stop</CtrlENG>
+		<CtrlCHN>Stop</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>cms_bt_WorkStop_Now</CtrlName>
+		<CtrlText>바로 Stop</CtrlText>
+		<CtrlKOR>바로 Stop</CtrlKOR>
+		<CtrlENG>Stop Immediately</CtrlENG>
+		<CtrlCHN>Stop Immediately</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>cms_bt_WorkStop_Step</CtrlName>
+		<CtrlText>현재 Step 완료 후 Stop</CtrlText>
+		<CtrlKOR>현재 Step 완료 후 Stop</CtrlKOR>
+		<CtrlENG>Stop after current step is completed</CtrlENG>
+		<CtrlCHN>Stop after current step is completed</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>cms_bt_WorkStop_Cycle</CtrlName>
+		<CtrlText>현재 Cycle 완료 후 Stop</CtrlText>
+		<CtrlKOR>현재 Cycle 완료 후 Stop</CtrlKOR>
+		<CtrlENG>Stop after current cycle is completed</CtrlENG>
+		<CtrlCHN>Stop after current cycle is completed</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>cms_bt_WorkReserve</CtrlName>
+		<CtrlText>다음 예약</CtrlText>
+		<CtrlKOR>다음 예약</CtrlKOR>
+		<CtrlENG>Reserve </CtrlENG>
+		<CtrlCHN>Reserve </CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>cms_bt_WorkPause</CtrlName>
+		<CtrlText>일시 정지</CtrlText>
+		<CtrlKOR>일시 정지</CtrlKOR>
+		<CtrlENG>Pause</CtrlENG>
+		<CtrlCHN>Pause</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>cms_bt_ContinueStart</CtrlName>
+		<CtrlText>연속 시작</CtrlText>
+		<CtrlKOR>연속 시작</CtrlKOR>
+		<CtrlENG>Resume</CtrlENG>
+		<CtrlCHN>Resume</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>cms_bt_NextStep</CtrlName>
+		<CtrlText>다음 Step</CtrlText>
+		<CtrlKOR>다음 Step</CtrlKOR>
+		<CtrlENG>Next Step</CtrlENG>
+		<CtrlCHN>Next Step</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>cms_bt_Initialize</CtrlName>
+		<CtrlText>초기화</CtrlText>
+		<CtrlKOR>초기화</CtrlKOR>
+		<CtrlENG>Reset</CtrlENG>
+		<CtrlCHN>Reset</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>cms_bt_AlarmClear</CtrlName>
+		<CtrlText>알람 Clear</CtrlText>
+		<CtrlKOR>알람 Clear</CtrlKOR>
+		<CtrlENG>Clear Alarm</CtrlENG>
+		<CtrlCHN>Clear Alarm</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>cms_bt_ScheduleView</CtrlName>
+		<CtrlText>스케줄 보기</CtrlText>
+		<CtrlKOR>스케줄 보기</CtrlKOR>
+		<CtrlENG>Schedule Viewer</CtrlENG>
+		<CtrlCHN>Schedule Viewer</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>cms_bt_ResultView</CtrlName>
+		<CtrlText>결과 보기</CtrlText>
+		<CtrlKOR>결과 보기</CtrlKOR>
+		<CtrlENG>Result Viewer</CtrlENG>
+		<CtrlCHN>Result Viewer</CtrlCHN>
+	</ucChannel_Status>
+	<ucChannel_Status>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>cms_bt_GraphView</CtrlName>
+		<CtrlText>실시간 그래프 [V/I/Q]</CtrlText>
+		<CtrlKOR>실시간 그래프 [V/I/Q]</CtrlKOR>
+		<CtrlENG>VI Trend Graph [V/I/Q]</CtrlENG>
+		<CtrlCHN>VI Trend Graph [V/I/Q]</CtrlCHN>
+	</ucChannel_Status>
+</Language_Set>

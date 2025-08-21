@@ -1,0 +1,4576 @@
+<?xml version="1.0" standalone="yes"?>
+<Recipe_Data>
+  <Basic_Info>
+    <Group_Name />
+    <Schedule_Name />
+    <CAN_File />
+    <AUX_File />
+  </Basic_Info>
+  <Safety_Info>
+    <Volt_Use>True</Volt_Use>
+    <Volt_Min>0</Volt_Min>
+    <Volt_Max>5</Volt_Max>
+    <Curr_Use>True</Curr_Use>
+    <Curr_Min>0</Curr_Min>
+    <Cruu_Max>200</Cruu_Max>
+    <Chamber_Use>False</Chamber_Use>
+    <Chamber_Min>25</Chamber_Min>
+    <Chamber_Max>50</Chamber_Max>
+    <Chiller_Use>False</Chiller_Use>
+    <Chiller_Min>25</Chiller_Min>
+    <Chiller_Max>50</Chiller_Max>
+    <DaqV_Use>False</DaqV_Use>
+    <DaqV_Min>2.5</DaqV_Min>
+    <DaqV_Max>4.5</DaqV_Max>
+    <DaqT_Use>False</DaqT_Use>
+    <DaqT_Min>25</DaqT_Min>
+    <DaqT_Max>50</DaqT_Max>
+    <BMSs_Use>False</BMSs_Use>
+    <BMSs_Min>15</BMSs_Min>
+    <BMSs_Max>90</BMSs_Max>
+    <BMSv_Use>False</BMSv_Use>
+    <BMSv_Min>2.5</BMSv_Min>
+    <BMSv_Max>4.5</BMSv_Max>
+    <BMSt_Use>False</BMSt_Use>
+    <BMSt_Min>25</BMSt_Min>
+    <BMSt_Max>50</BMSt_Max>
+  </Safety_Info>
+  <Step_Info>
+    <Step_No>1</Step_No>
+    <Step_Type>0</Step_Type>
+    <Step_Mode>-1</Step_Mode>
+    <Work_CV>-1</Work_CV>
+    <Work_CC>-1</Work_CC>
+    <Work_CP>-1</Work_CP>
+    <Work_CR>-1</Work_CR>
+    <Work_Pattern />
+    <ACIA_Use>False</ACIA_Use>
+    <ACIA_Type>-1</ACIA_Type>
+    <MBT_Start_Signal>-1</MBT_Start_Signal>
+    <MBT_End_Signal>-1</MBT_End_Signal>
+    <MBT_I_Range>-1</MBT_I_Range>
+    <MBT_Density>-1</MBT_Density>
+    <MBT_Delay>-1</MBT_Delay>
+    <MBT_Skip_Cycle>-1</MBT_Skip_Cycle>
+    <MxZ_Start_Delay>-1</MxZ_Start_Delay>
+    <MxZ_Current>-1</MxZ_Current>
+    <MxZ_Density>-1</MxZ_Density>
+    <MxZ_Delay>-1</MxZ_Delay>
+    <MxZ_Range_Signal>-1</MxZ_Range_Signal>
+    <MxZ_Single_Signal>-1</MxZ_Single_Signal>
+    <Cut_Volt_Use>False</Cut_Volt_Use>
+    <Cut_Volt_Lower>-1</Cut_Volt_Lower>
+    <Cut_Curr_Use>False</Cut_Curr_Use>
+    <Cut_Curr>-1</Cut_Curr>
+    <Cut_Time_Use>False</Cut_Time_Use>
+    <Cut_Time_Hour>-1</Cut_Time_Hour>
+    <Cut_Time_Min>-1</Cut_Time_Min>
+    <Cut_Time_Sec>-1</Cut_Time_Sec>
+    <Cut_Capacity_Use>False</Cut_Capacity_Use>
+    <Cut_Capacity_Type>-1</Cut_Capacity_Type>
+    <Cut_Capacity>-1</Cut_Capacity>
+    <Cut_SOC_DOD_Type>0</Cut_SOC_DOD_Type>
+    <Cut_SOC_DOD_Use>False</Cut_SOC_DOD_Use>
+    <Cut_No_SOC_DOD>-1</Cut_No_SOC_DOD>
+    <Cut_Per_SOC_DOD>-1</Cut_Per_SOC_DOD>
+    <Cut_Watt_Use>False</Cut_Watt_Use>
+    <Cut_Watt>-1</Cut_Watt>
+    <Cut_Power_Use>False</Cut_Power_Use>
+    <Cut_Power>-1</Cut_Power>
+    <Cut_CV_Time_Use>False</Cut_CV_Time_Use>
+    <Cut_CV_Time_Hour>-1</Cut_CV_Time_Hour>
+    <Cut_CV_Time_Min>-1</Cut_CV_Time_Min>
+    <Cut_CV_Time_Sec>-1</Cut_CV_Time_Sec>
+    <Chamber_Use>False</Chamber_Use>
+    <Chamber_Target_Temp>-1</Chamber_Target_Temp>
+    <Chamber_Target_Time>-1</Chamber_Target_Time>
+    <Chamber_Maintain_Use>False</Chamber_Maintain_Use>
+    <Chamber_Maintain_Temp>-1</Chamber_Maintain_Temp>
+    <Chiller_Use>False</Chiller_Use>
+    <Chiller_Target_Temp>-1</Chiller_Target_Temp>
+    <Chiller_Target_Time>-1</Chiller_Target_Time>
+    <Chiller_Maintain_Use>False</Chiller_Maintain_Use>
+    <Chiller_Maintain_Temp>-1</Chiller_Maintain_Temp>
+    <Cycle_Cnt>-1</Cycle_Cnt>
+    <Logging_Time_Use>False</Logging_Time_Use>
+    <Logging_Time>-1</Logging_Time>
+    <Logging_Time_Volt_Use>False</Logging_Time_Volt_Use>
+    <Logging_Time_Volt>-1</Logging_Time_Volt>
+    <Logging_Time_Curr_Use>False</Logging_Time_Curr_Use>
+    <Logging_Time_Curr>-1</Logging_Time_Curr>
+    <Logging_Time_Temp_Use>False</Logging_Time_Temp_Use>
+    <Logging_Time_Temp>-1</Logging_Time_Temp>
+    <Step_Safety_Volt_Use>False</Step_Safety_Volt_Use>
+    <Step_Safety_Volt_Lower>-1</Step_Safety_Volt_Lower>
+    <Step_Safety_Volt_Upper>-1</Step_Safety_Volt_Upper>
+    <Step_Safety_Curr_Use>False</Step_Safety_Curr_Use>
+    <Step_Safety_Curr_Lower>-1</Step_Safety_Curr_Lower>
+    <Step_Safety_Curr_Upper>-1</Step_Safety_Curr_Upper>
+    <Move_Step_Volt>-1</Move_Step_Volt>
+    <Move_Step_Curr>-1</Move_Step_Curr>
+    <Move_Step_Time>-1</Move_Step_Time>
+    <Move_Step_Capa>-1</Move_Step_Capa>
+    <Move_Step_SOC_DOD>-1</Move_Step_SOC_DOD>
+    <CAN_USE>False</CAN_USE>
+    <CAN_File />
+    <CAN_INDEX />
+    <AUX_USE>False</AUX_USE>
+    <AUX_File />
+    <AUX_V_INDEX />
+    <AUX_T_INDEX />
+    <Cut_Volt_Upper>-1</Cut_Volt_Upper>
+  </Step_Info>
+  <Step_Info>
+    <Step_No>2</Step_No>
+    <Step_Type>1</Step_Type>
+    <Step_Mode>1</Step_Mode>
+    <Work_CV>0</Work_CV>
+    <Work_CC>10</Work_CC>
+    <Work_CP>0</Work_CP>
+    <Work_CR>0</Work_CR>
+    <Work_Pattern />
+    <ACIA_Use>False</ACIA_Use>
+    <ACIA_Type>-1</ACIA_Type>
+    <MBT_Start_Signal>-1</MBT_Start_Signal>
+    <MBT_End_Signal>-1</MBT_End_Signal>
+    <MBT_I_Range>-1</MBT_I_Range>
+    <MBT_Density>-1</MBT_Density>
+    <MBT_Delay>-1</MBT_Delay>
+    <MBT_Skip_Cycle>-1</MBT_Skip_Cycle>
+    <MxZ_Start_Delay>-1</MxZ_Start_Delay>
+    <MxZ_Current>-1</MxZ_Current>
+    <MxZ_Density>-1</MxZ_Density>
+    <MxZ_Delay>-1</MxZ_Delay>
+    <MxZ_Range_Signal>-1</MxZ_Range_Signal>
+    <MxZ_Single_Signal>-1</MxZ_Single_Signal>
+    <Cut_Volt_Use>True</Cut_Volt_Use>
+    <Cut_Volt_Lower>-1</Cut_Volt_Lower>
+    <Cut_Curr_Use>False</Cut_Curr_Use>
+    <Cut_Curr>-1</Cut_Curr>
+    <Cut_Time_Use>True</Cut_Time_Use>
+    <Cut_Time_Hour>0</Cut_Time_Hour>
+    <Cut_Time_Min>0</Cut_Time_Min>
+    <Cut_Time_Sec>10</Cut_Time_Sec>
+    <Cut_Capacity_Use>False</Cut_Capacity_Use>
+    <Cut_Capacity_Type>0</Cut_Capacity_Type>
+    <Cut_Capacity>-1</Cut_Capacity>
+    <Cut_SOC_DOD_Type>0</Cut_SOC_DOD_Type>
+    <Cut_SOC_DOD_Use>False</Cut_SOC_DOD_Use>
+    <Cut_No_SOC_DOD>-1</Cut_No_SOC_DOD>
+    <Cut_Per_SOC_DOD>-1</Cut_Per_SOC_DOD>
+    <Cut_Watt_Use>False</Cut_Watt_Use>
+    <Cut_Watt>0</Cut_Watt>
+    <Cut_Power_Use>False</Cut_Power_Use>
+    <Cut_Power>0</Cut_Power>
+    <Cut_CV_Time_Use>False</Cut_CV_Time_Use>
+    <Cut_CV_Time_Hour>0</Cut_CV_Time_Hour>
+    <Cut_CV_Time_Min>0</Cut_CV_Time_Min>
+    <Cut_CV_Time_Sec>0</Cut_CV_Time_Sec>
+    <Chamber_Use>False</Chamber_Use>
+    <Chamber_Target_Temp>-1</Chamber_Target_Temp>
+    <Chamber_Target_Time>-1</Chamber_Target_Time>
+    <Chamber_Maintain_Use>False</Chamber_Maintain_Use>
+    <Chamber_Maintain_Temp>-1</Chamber_Maintain_Temp>
+    <Chiller_Use>False</Chiller_Use>
+    <Chiller_Target_Temp>-1</Chiller_Target_Temp>
+    <Chiller_Target_Time>-1</Chiller_Target_Time>
+    <Chiller_Maintain_Use>False</Chiller_Maintain_Use>
+    <Chiller_Maintain_Temp>-1</Chiller_Maintain_Temp>
+    <Cycle_Cnt>-1</Cycle_Cnt>
+    <Logging_Time_Use>True</Logging_Time_Use>
+    <Logging_Time>1000</Logging_Time>
+    <Logging_Time_Volt_Use>False</Logging_Time_Volt_Use>
+    <Logging_Time_Volt>-1</Logging_Time_Volt>
+    <Logging_Time_Curr_Use>False</Logging_Time_Curr_Use>
+    <Logging_Time_Curr>-1</Logging_Time_Curr>
+    <Logging_Time_Temp_Use>False</Logging_Time_Temp_Use>
+    <Logging_Time_Temp>-1</Logging_Time_Temp>
+    <Step_Safety_Volt_Use>False</Step_Safety_Volt_Use>
+    <Step_Safety_Volt_Lower>-1</Step_Safety_Volt_Lower>
+    <Step_Safety_Volt_Upper>-1</Step_Safety_Volt_Upper>
+    <Step_Safety_Curr_Use>False</Step_Safety_Curr_Use>
+    <Step_Safety_Curr_Lower>-1</Step_Safety_Curr_Lower>
+    <Step_Safety_Curr_Upper>-1</Step_Safety_Curr_Upper>
+    <Move_Step_Volt>-1</Move_Step_Volt>
+    <Move_Step_Curr>-1</Move_Step_Curr>
+    <Move_Step_Time>-1</Move_Step_Time>
+    <Move_Step_Capa>-1</Move_Step_Capa>
+    <Move_Step_SOC_DOD>-1</Move_Step_SOC_DOD>
+    <CAN_USE>False</CAN_USE>
+    <CAN_File />
+    <CAN_INDEX />
+    <AUX_USE>False</AUX_USE>
+    <AUX_File />
+    <AUX_V_INDEX />
+    <AUX_T_INDEX />
+    <Cut_Volt_Upper>25</Cut_Volt_Upper>
+  </Step_Info>
+  <Step_Info>
+    <Step_No>3</Step_No>
+    <Step_Type>8</Step_Type>
+    <Step_Mode>-1</Step_Mode>
+    <Work_CV>0</Work_CV>
+    <Work_CC>10</Work_CC>
+    <Work_CP>0</Work_CP>
+    <Work_CR>0</Work_CR>
+    <Work_Pattern />
+    <ACIA_Use>False</ACIA_Use>
+    <ACIA_Type>-1</ACIA_Type>
+    <MBT_Start_Signal>-1</MBT_Start_Signal>
+    <MBT_End_Signal>-1</MBT_End_Signal>
+    <MBT_I_Range>-1</MBT_I_Range>
+    <MBT_Density>-1</MBT_Density>
+    <MBT_Delay>-1</MBT_Delay>
+    <MBT_Skip_Cycle>-1</MBT_Skip_Cycle>
+    <MxZ_Start_Delay>-1</MxZ_Start_Delay>
+    <MxZ_Current>-1</MxZ_Current>
+    <MxZ_Density>-1</MxZ_Density>
+    <MxZ_Delay>-1</MxZ_Delay>
+    <MxZ_Range_Signal>-1</MxZ_Range_Signal>
+    <MxZ_Single_Signal>-1</MxZ_Single_Signal>
+    <Cut_Volt_Use>True</Cut_Volt_Use>
+    <Cut_Volt_Lower>0</Cut_Volt_Lower>
+    <Cut_Curr_Use>False</Cut_Curr_Use>
+    <Cut_Curr>-1</Cut_Curr>
+    <Cut_Time_Use>True</Cut_Time_Use>
+    <Cut_Time_Hour>0</Cut_Time_Hour>
+    <Cut_Time_Min>0</Cut_Time_Min>
+    <Cut_Time_Sec>10</Cut_Time_Sec>
+    <Cut_Capacity_Use>False</Cut_Capacity_Use>
+    <Cut_Capacity_Type>0</Cut_Capacity_Type>
+    <Cut_Capacity>-1</Cut_Capacity>
+    <Cut_SOC_DOD_Type>0</Cut_SOC_DOD_Type>
+    <Cut_SOC_DOD_Use>False</Cut_SOC_DOD_Use>
+    <Cut_No_SOC_DOD>-1</Cut_No_SOC_DOD>
+    <Cut_Per_SOC_DOD>-1</Cut_Per_SOC_DOD>
+    <Cut_Watt_Use>False</Cut_Watt_Use>
+    <Cut_Watt>0</Cut_Watt>
+    <Cut_Power_Use>False</Cut_Power_Use>
+    <Cut_Power>0</Cut_Power>
+    <Cut_CV_Time_Use>False</Cut_CV_Time_Use>
+    <Cut_CV_Time_Hour>0</Cut_CV_Time_Hour>
+    <Cut_CV_Time_Min>0</Cut_CV_Time_Min>
+    <Cut_CV_Time_Sec>0</Cut_CV_Time_Sec>
+    <Chamber_Use>False</Chamber_Use>
+    <Chamber_Target_Temp>-1</Chamber_Target_Temp>
+    <Chamber_Target_Time>-1</Chamber_Target_Time>
+    <Chamber_Maintain_Use>False</Chamber_Maintain_Use>
+    <Chamber_Maintain_Temp>-1</Chamber_Maintain_Temp>
+    <Chiller_Use>False</Chiller_Use>
+    <Chiller_Target_Temp>-1</Chiller_Target_Temp>
+    <Chiller_Target_Time>-1</Chiller_Target_Time>
+    <Chiller_Maintain_Use>False</Chiller_Maintain_Use>
+    <Chiller_Maintain_Temp>-1</Chiller_Maintain_Temp>
+    <Cycle_Cnt>1</Cycle_Cnt>
+    <Logging_Time_Use>True</Logging_Time_Use>
+    <Logging_Time>1000</Logging_Time>
+    <Logging_Time_Volt_Use>False</Logging_Time_Volt_Use>
+    <Logging_Time_Volt>-1</Logging_Time_Volt>
+    <Logging_Time_Curr_Use>False</Logging_Time_Curr_Use>
+    <Logging_Time_Curr>-1</Logging_Time_Curr>
+    <Logging_Time_Temp_Use>False</Logging_Time_Temp_Use>
+    <Logging_Time_Temp>-1</Logging_Time_Temp>
+    <Step_Safety_Volt_Use>False</Step_Safety_Volt_Use>
+    <Step_Safety_Volt_Lower>-1</Step_Safety_Volt_Lower>
+    <Step_Safety_Volt_Upper>-1</Step_Safety_Volt_Upper>
+    <Step_Safety_Curr_Use>False</Step_Safety_Curr_Use>
+    <Step_Safety_Curr_Lower>-1</Step_Safety_Curr_Lower>
+    <Step_Safety_Curr_Upper>-1</Step_Safety_Curr_Upper>
+    <Move_Step_Volt>-1</Move_Step_Volt>
+    <Move_Step_Curr>-1</Move_Step_Curr>
+    <Move_Step_Time>-1</Move_Step_Time>
+    <Move_Step_Capa>-1</Move_Step_Capa>
+    <Move_Step_SOC_DOD>-1</Move_Step_SOC_DOD>
+    <CAN_USE>False</CAN_USE>
+    <CAN_INDEX />
+    <AUX_USE>False</AUX_USE>
+    <AUX_V_INDEX />
+    <AUX_T_INDEX />
+    <Cut_Volt_Upper>0</Cut_Volt_Upper>
+  </Step_Info>
+  <Step_Info>
+    <Step_No>4</Step_No>
+    <Step_Type>8</Step_Type>
+    <Step_Mode>-1</Step_Mode>
+    <Work_CV>-1</Work_CV>
+    <Work_CC>-1</Work_CC>
+    <Work_CP>-1</Work_CP>
+    <Work_CR>-1</Work_CR>
+    <Work_Pattern />
+    <ACIA_Use>False</ACIA_Use>
+    <ACIA_Type>-1</ACIA_Type>
+    <MBT_Start_Signal>-1</MBT_Start_Signal>
+    <MBT_End_Signal>-1</MBT_End_Signal>
+    <MBT_I_Range>-1</MBT_I_Range>
+    <MBT_Density>-1</MBT_Density>
+    <MBT_Delay>-1</MBT_Delay>
+    <MBT_Skip_Cycle>-1</MBT_Skip_Cycle>
+    <MxZ_Start_Delay>-1</MxZ_Start_Delay>
+    <MxZ_Current>-1</MxZ_Current>
+    <MxZ_Density>-1</MxZ_Density>
+    <MxZ_Delay>-1</MxZ_Delay>
+    <MxZ_Range_Signal>-1</MxZ_Range_Signal>
+    <MxZ_Single_Signal>-1</MxZ_Single_Signal>
+    <Cut_Volt_Use>False</Cut_Volt_Use>
+    <Cut_Volt_Lower>-1</Cut_Volt_Lower>
+    <Cut_Curr_Use>False</Cut_Curr_Use>
+    <Cut_Curr>-1</Cut_Curr>
+    <Cut_Time_Use>False</Cut_Time_Use>
+    <Cut_Time_Hour>-1</Cut_Time_Hour>
+    <Cut_Time_Min>-1</Cut_Time_Min>
+    <Cut_Time_Sec>-1</Cut_Time_Sec>
+    <Cut_Capacity_Use>False</Cut_Capacity_Use>
+    <Cut_Capacity_Type>-1</Cut_Capacity_Type>
+    <Cut_Capacity>-1</Cut_Capacity>
+    <Cut_SOC_DOD_Type>0</Cut_SOC_DOD_Type>
+    <Cut_SOC_DOD_Use>False</Cut_SOC_DOD_Use>
+    <Cut_No_SOC_DOD>-1</Cut_No_SOC_DOD>
+    <Cut_Per_SOC_DOD>-1</Cut_Per_SOC_DOD>
+    <Cut_Watt_Use>False</Cut_Watt_Use>
+    <Cut_Watt>-1</Cut_Watt>
+    <Cut_Power_Use>False</Cut_Power_Use>
+    <Cut_Power>-1</Cut_Power>
+    <Cut_CV_Time_Use>False</Cut_CV_Time_Use>
+    <Cut_CV_Time_Hour>-1</Cut_CV_Time_Hour>
+    <Cut_CV_Time_Min>-1</Cut_CV_Time_Min>
+    <Cut_CV_Time_Sec>-1</Cut_CV_Time_Sec>
+    <Chamber_Use>False</Chamber_Use>
+    <Chamber_Target_Temp>-1</Chamber_Target_Temp>
+    <Chamber_Target_Time>-1</Chamber_Target_Time>
+    <Chamber_Maintain_Use>False</Chamber_Maintain_Use>
+    <Chamber_Maintain_Temp>-1</Chamber_Maintain_Temp>
+    <Chiller_Use>False</Chiller_Use>
+    <Chiller_Target_Temp>-1</Chiller_Target_Temp>
+    <Chiller_Target_Time>-1</Chiller_Target_Time>
+    <Chiller_Maintain_Use>False</Chiller_Maintain_Use>
+    <Chiller_Maintain_Temp>-1</Chiller_Maintain_Temp>
+    <Cycle_Cnt>1</Cycle_Cnt>
+    <Logging_Time_Use>False</Logging_Time_Use>
+    <Logging_Time>-1</Logging_Time>
+    <Logging_Time_Volt_Use>False</Logging_Time_Volt_Use>
+    <Logging_Time_Volt>-1</Logging_Time_Volt>
+    <Logging_Time_Curr_Use>False</Logging_Time_Curr_Use>
+    <Logging_Time_Curr>-1</Logging_Time_Curr>
+    <Logging_Time_Temp_Use>False</Logging_Time_Temp_Use>
+    <Logging_Time_Temp>-1</Logging_Time_Temp>
+    <Step_Safety_Volt_Use>False</Step_Safety_Volt_Use>
+    <Step_Safety_Volt_Lower>-1</Step_Safety_Volt_Lower>
+    <Step_Safety_Volt_Upper>-1</Step_Safety_Volt_Upper>
+    <Step_Safety_Curr_Use>False</Step_Safety_Curr_Use>
+    <Step_Safety_Curr_Lower>-1</Step_Safety_Curr_Lower>
+    <Step_Safety_Curr_Upper>-1</Step_Safety_Curr_Upper>
+    <Move_Step_Volt>-1</Move_Step_Volt>
+    <Move_Step_Curr>-1</Move_Step_Curr>
+    <Move_Step_Time>-1</Move_Step_Time>
+    <Move_Step_Capa>-1</Move_Step_Capa>
+    <Move_Step_SOC_DOD>-1</Move_Step_SOC_DOD>
+    <CAN_USE>False</CAN_USE>
+    <CAN_File />
+    <CAN_INDEX />
+    <AUX_USE>False</AUX_USE>
+    <AUX_File />
+    <AUX_V_INDEX />
+    <AUX_T_INDEX />
+    <Cut_Volt_Upper>-1</Cut_Volt_Upper>
+  </Step_Info>
+  <Step_Info>
+    <Step_No>5</Step_No>
+    <Step_Type>9</Step_Type>
+    <Step_Mode>-1</Step_Mode>
+    <Work_CV>-1</Work_CV>
+    <Work_CC>-1</Work_CC>
+    <Work_CP>-1</Work_CP>
+    <Work_CR>-1</Work_CR>
+    <Work_Pattern />
+    <ACIA_Use>False</ACIA_Use>
+    <ACIA_Type>-1</ACIA_Type>
+    <MBT_Start_Signal>-1</MBT_Start_Signal>
+    <MBT_End_Signal>-1</MBT_End_Signal>
+    <MBT_I_Range>-1</MBT_I_Range>
+    <MBT_Density>-1</MBT_Density>
+    <MBT_Delay>-1</MBT_Delay>
+    <MBT_Skip_Cycle>-1</MBT_Skip_Cycle>
+    <MxZ_Start_Delay>-1</MxZ_Start_Delay>
+    <MxZ_Current>-1</MxZ_Current>
+    <MxZ_Density>-1</MxZ_Density>
+    <MxZ_Delay>-1</MxZ_Delay>
+    <MxZ_Range_Signal>-1</MxZ_Range_Signal>
+    <MxZ_Single_Signal>-1</MxZ_Single_Signal>
+    <Cut_Volt_Use>False</Cut_Volt_Use>
+    <Cut_Volt_Lower>-1</Cut_Volt_Lower>
+    <Cut_Curr_Use>False</Cut_Curr_Use>
+    <Cut_Curr>-1</Cut_Curr>
+    <Cut_Time_Use>False</Cut_Time_Use>
+    <Cut_Time_Hour>-1</Cut_Time_Hour>
+    <Cut_Time_Min>-1</Cut_Time_Min>
+    <Cut_Time_Sec>-1</Cut_Time_Sec>
+    <Cut_Capacity_Use>False</Cut_Capacity_Use>
+    <Cut_Capacity_Type>-1</Cut_Capacity_Type>
+    <Cut_Capacity>-1</Cut_Capacity>
+    <Cut_SOC_DOD_Type>0</Cut_SOC_DOD_Type>
+    <Cut_SOC_DOD_Use>False</Cut_SOC_DOD_Use>
+    <Cut_No_SOC_DOD>-1</Cut_No_SOC_DOD>
+    <Cut_Per_SOC_DOD>-1</Cut_Per_SOC_DOD>
+    <Cut_Watt_Use>False</Cut_Watt_Use>
+    <Cut_Watt>-1</Cut_Watt>
+    <Cut_Power_Use>False</Cut_Power_Use>
+    <Cut_Power>-1</Cut_Power>
+    <Cut_CV_Time_Use>False</Cut_CV_Time_Use>
+    <Cut_CV_Time_Hour>-1</Cut_CV_Time_Hour>
+    <Cut_CV_Time_Min>-1</Cut_CV_Time_Min>
+    <Cut_CV_Time_Sec>-1</Cut_CV_Time_Sec>
+    <Chamber_Use>False</Chamber_Use>
+    <Chamber_Target_Temp>-1</Chamber_Target_Temp>
+    <Chamber_Target_Time>-1</Chamber_Target_Time>
+    <Chamber_Maintain_Use>False</Chamber_Maintain_Use>
+    <Chamber_Maintain_Temp>-1</Chamber_Maintain_Temp>
+    <Chiller_Use>False</Chiller_Use>
+    <Chiller_Target_Temp>-1</Chiller_Target_Temp>
+    <Chiller_Target_Time>-1</Chiller_Target_Time>
+    <Chiller_Maintain_Use>False</Chiller_Maintain_Use>
+    <Chiller_Maintain_Temp>-1</Chiller_Maintain_Temp>
+    <Cycle_Cnt>-1</Cycle_Cnt>
+    <Logging_Time_Use>False</Logging_Time_Use>
+    <Logging_Time>-1</Logging_Time>
+    <Logging_Time_Volt_Use>False</Logging_Time_Volt_Use>
+    <Logging_Time_Volt>-1</Logging_Time_Volt>
+    <Logging_Time_Curr_Use>False</Logging_Time_Curr_Use>
+    <Logging_Time_Curr>-1</Logging_Time_Curr>
+    <Logging_Time_Temp_Use>False</Logging_Time_Temp_Use>
+    <Logging_Time_Temp>-1</Logging_Time_Temp>
+    <Step_Safety_Volt_Use>False</Step_Safety_Volt_Use>
+    <Step_Safety_Volt_Lower>-1</Step_Safety_Volt_Lower>
+    <Step_Safety_Volt_Upper>-1</Step_Safety_Volt_Upper>
+    <Step_Safety_Curr_Use>False</Step_Safety_Curr_Use>
+    <Step_Safety_Curr_Lower>-1</Step_Safety_Curr_Lower>
+    <Step_Safety_Curr_Upper>-1</Step_Safety_Curr_Upper>
+    <Move_Step_Volt>-1</Move_Step_Volt>
+    <Move_Step_Curr>-1</Move_Step_Curr>
+    <Move_Step_Time>-1</Move_Step_Time>
+    <Move_Step_Capa>-1</Move_Step_Capa>
+    <Move_Step_SOC_DOD>-1</Move_Step_SOC_DOD>
+    <CAN_USE>False</CAN_USE>
+    <CAN_File />
+    <CAN_INDEX />
+    <AUX_USE>False</AUX_USE>
+    <AUX_File />
+    <AUX_V_INDEX />
+    <AUX_T_INDEX />
+    <Cut_Volt_Upper>-1</Cut_Volt_Upper>
+  </Step_Info>
+  <MDBC_Info>
+    <File_Name />
+    <Step_Index>-1</Step_Index>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name />
+    <Signal_Addr>0</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>0</Signal_Size>
+    <Signal_ByteOrder />
+    <Signal_Type />
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>0</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name>-1</CODE_Name>
+    <CODE_Desc>-1</CODE_Desc>
+  </MDBC_Info>
+  <AUX_Info_Volt>
+    <AUX_V_Use>False</AUX_V_Use>
+    <AUX_V_File />
+    <AUX_V_Step_Index>-1</AUX_V_Step_Index>
+    <AUX_V_Index>-1</AUX_V_Index>
+    <AUX_V_Name />
+    <AUX_V_Upper>-1</AUX_V_Upper>
+    <AUX_V_Lower>-1</AUX_V_Lower>
+    <AUX_V_Step>-1</AUX_V_Step>
+  </AUX_Info_Volt>
+  <AUX_Info_Temp>
+    <AUX_T_Use>False</AUX_T_Use>
+    <AUX_T_File />
+    <AUX_T_Step_Index>-1</AUX_T_Step_Index>
+    <AUX_T_Index>-1</AUX_T_Index>
+    <AUX_T_Name />
+    <AUX_T_Upper>-1</AUX_T_Upper>
+    <AUX_T_Lower>-1</AUX_T_Lower>
+    <AUX_T_Step>-1</AUX_T_Step>
+  </AUX_Info_Temp>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Heartbeat</Signal_Name>
+    <Signal_Addr>402718721</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>8</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>255</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>1</CAN_Safty_Upper>
+    <CAN_Safty_Lower>1</CAN_Safty_Lower>
+    <CAN_Cut_Upper>2</CAN_Cut_Upper>
+    <CAN_Cut_Lower>3</CAN_Cut_Lower>
+    <CODE_NO>2022</CODE_NO>
+    <CODE_Name>333</CODE_Name>
+    <CODE_Desc>asafasfg</CODE_Desc>
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Hardware_Version</Signal_Name>
+    <Signal_Addr>402718721</Signal_Addr>
+    <Signal_SBit>40</Signal_SBit>
+    <Signal_Size>8</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>255</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>1024</CODE_NO>
+    <CODE_Name>kkkkk</CODE_Name>
+    <CODE_Desc>comment</CODE_Desc>
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>True</CAN_Use>
+    <Signal_Name>Master_BMS_Fimware_Version</Signal_Name>
+    <Signal_Addr>402718721</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>8</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>255</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>1</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Cell_Balancing_Status</Signal_Name>
+    <Signal_Addr>402718721</Signal_Addr>
+    <Signal_SBit>56</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment>0 "Stop" 1 "Run" </Signal_Comment>
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Fan_Status</Signal_Name>
+    <Signal_Addr>402718722</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment>0 "Off" 1 "On" </Signal_Comment>
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Heater_Status</Signal_Name>
+    <Signal_Addr>402718722</Signal_Addr>
+    <Signal_SBit>1</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment>0 "Off" 1 "On" </Signal_Comment>
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>True</CAN_Use>
+    <Signal_Name>Master_BMS_SOC</Signal_Name>
+    <Signal_Addr>402718723</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1000</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>True</CAN_Use>
+    <Signal_Name>Master_BMS_SOH</Signal_Name>
+    <Signal_Addr>402718723</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>8</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>100</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>True</CAN_Use>
+    <Signal_Name>Master_BMS_Rack_Voltage</Signal_Name>
+    <Signal_Addr>402718723</Signal_Addr>
+    <Signal_SBit>24</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Rack_Current</Signal_Name>
+    <Signal_Addr>402718723</Signal_Addr>
+    <Signal_SBit>40</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>U</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_Relay_Plus_Status</Signal_Name>
+    <Signal_Addr>402718723</Signal_Addr>
+    <Signal_SBit>56</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment>0 "Open" 1 "Close" </Signal_Comment>
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_Relay_Minus_Status</Signal_Name>
+    <Signal_Addr>402718723</Signal_Addr>
+    <Signal_SBit>57</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment>0 "Open" 1 "Close" </Signal_Comment>
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Status</Signal_Name>
+    <Signal_Addr>402718723</Signal_Addr>
+    <Signal_SBit>58</Signal_SBit>
+    <Signal_Size>2</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>2</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment>0 "Idel" 1 "Charge" 2 "Discharge" </Signal_Comment>
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Standby</Signal_Name>
+    <Signal_Addr>402718723</Signal_Addr>
+    <Signal_SBit>60</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment>0 "Not Standby" 1 "Standby" </Signal_Comment>
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Ready</Signal_Name>
+    <Signal_Addr>402718723</Signal_Addr>
+    <Signal_SBit>61</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment>0 "Not Ready" 1 "Ready" </Signal_Comment>
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Warning</Signal_Name>
+    <Signal_Addr>402718723</Signal_Addr>
+    <Signal_SBit>62</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment>0 "Normal" 1 "Warning" </Signal_Comment>
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Fault</Signal_Name>
+    <Signal_Addr>402718723</Signal_Addr>
+    <Signal_SBit>63</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment>0 "Normal" 1 "Fault" </Signal_Comment>
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Maximum_Cell_Voltage</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Minimum_Cell_Voltage</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Maximum_Cell_Temperature</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>8</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>U</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>255</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Minimum_Cell_Temperature</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>40</Signal_SBit>
+    <Signal_Size>8</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>U</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>255</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_Under_Voltage_Warning</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_Over_Voltage_Warning</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>49</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_Over_Temperature_Warning</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>50</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_Under_Temperature_Warning</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>51</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_Charge_Over_Current_Warning</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>52</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_Discharge_Over_Current_Warn</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>53</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_SOC_High_Warning</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>54</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_SOC_Low_Warning</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>55</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_Under_Voltage_Error</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>56</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_Over_Voltage_Error</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>57</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_Over_Temperature_Error</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>58</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_Under_Temperature_Error</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>59</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_Charge_Over_Current_Error</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>60</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_Discharge_Over_Current_Erro</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>61</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_SOC_High_Error</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>62</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Rack_SOC_Low_Error</Signal_Name>
+    <Signal_Addr>402718724</Signal_Addr>
+    <Signal_SBit>63</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Rack_Main_Fuse_Status</Signal_Name>
+    <Signal_Addr>402718725</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment>0 "Normal" 1 "Open" </Signal_Comment>
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Cell_Voltage_Imbalanc</Signal_Name>
+    <Signal_Addr>402718725</Signal_Addr>
+    <Signal_SBit>1</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment>0 "Normal" 1 "Imbalance" </Signal_Comment>
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Cell_Temperature_Imba</Signal_Name>
+    <Signal_Addr>402718725</Signal_Addr>
+    <Signal_SBit>2</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment>0 "Normal" 1 "Imbalance" </Signal_Comment>
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Gateway_CAN_Communication_Error</Signal_Name>
+    <Signal_Addr>402718725</Signal_Addr>
+    <Signal_SBit>56</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_CPU_Resistor_SelfTest</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_FPU_Resistor_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>1</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_RAM_L0_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>2</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_RAM_L1_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>3</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_RAM_L2_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>4</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_RAM_L3_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>5</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_RAM_L4_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>6</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_RAM_L5_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>7</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_RAM_L6_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>8</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_RAM_L7_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>9</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Flash_Memory_Checksum</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>10</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Interrupt_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>11</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Program_Counter_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>12</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Clock_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>13</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_SPI_Communication_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>14</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_CAN_Communication_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>15</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Watchdog_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_GPIO_Input_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>17</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_ADC_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>18</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_CPU_Timer0_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>19</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_CPU_Timer1_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>20</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_CPU_Timer2_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>21</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_GPIO_Output_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>22</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Main_Relay_Off_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>23</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Main_Relay_Aux_Contac</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>24</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Current_Sensor_ST</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>25</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Invalid_Pack_Voltage_</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>26</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_Main_Fuse_Status</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>27</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_EEPROM_RW_Fail</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>28</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_External_Watchdog_Fai</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>29</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Communication_Fail</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>30</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Master_BMS_MODBUS_Not_Ready</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>31</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_PEC_Fail</Signal_Name>
+    <Signal_Addr>402718726</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>1</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>1</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_temperature</Signal_Name>
+    <Signal_Addr>402718979</Signal_Addr>
+    <Signal_SBit>8</Signal_SBit>
+    <Signal_Size>8</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>U</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>255</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage1</Signal_Name>
+    <Signal_Addr>402718980</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage2</Signal_Name>
+    <Signal_Addr>402718980</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage3</Signal_Name>
+    <Signal_Addr>402718980</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage4</Signal_Name>
+    <Signal_Addr>402718980</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage5</Signal_Name>
+    <Signal_Addr>402718981</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage6</Signal_Name>
+    <Signal_Addr>402718981</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage7</Signal_Name>
+    <Signal_Addr>402718981</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage8</Signal_Name>
+    <Signal_Addr>402718981</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage9</Signal_Name>
+    <Signal_Addr>402718982</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage10</Signal_Name>
+    <Signal_Addr>402718982</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage11</Signal_Name>
+    <Signal_Addr>402718982</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage12</Signal_Name>
+    <Signal_Addr>402718982</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage13</Signal_Name>
+    <Signal_Addr>402718983</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage14</Signal_Name>
+    <Signal_Addr>402718983</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage15</Signal_Name>
+    <Signal_Addr>402718983</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage16</Signal_Name>
+    <Signal_Addr>402718983</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage17</Signal_Name>
+    <Signal_Addr>402718984</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage18</Signal_Name>
+    <Signal_Addr>402718984</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage19</Signal_Name>
+    <Signal_Addr>402718984</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage20</Signal_Name>
+    <Signal_Addr>402718984</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_temperature</Signal_Name>
+    <Signal_Addr>402719235</Signal_Addr>
+    <Signal_SBit>8</Signal_SBit>
+    <Signal_Size>8</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>U</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>255</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage1</Signal_Name>
+    <Signal_Addr>402719236</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage2</Signal_Name>
+    <Signal_Addr>402719236</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage3</Signal_Name>
+    <Signal_Addr>402719236</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage4</Signal_Name>
+    <Signal_Addr>402719236</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage5</Signal_Name>
+    <Signal_Addr>402719237</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage6</Signal_Name>
+    <Signal_Addr>402719237</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage7</Signal_Name>
+    <Signal_Addr>402719237</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage8</Signal_Name>
+    <Signal_Addr>402719237</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage9</Signal_Name>
+    <Signal_Addr>402719238</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage10</Signal_Name>
+    <Signal_Addr>402719238</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage11</Signal_Name>
+    <Signal_Addr>402719238</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage12</Signal_Name>
+    <Signal_Addr>402719238</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage13</Signal_Name>
+    <Signal_Addr>402719239</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage14</Signal_Name>
+    <Signal_Addr>402719239</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage15</Signal_Name>
+    <Signal_Addr>402719239</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage16</Signal_Name>
+    <Signal_Addr>402719239</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage17</Signal_Name>
+    <Signal_Addr>402719240</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage18</Signal_Name>
+    <Signal_Addr>402719240</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage19</Signal_Name>
+    <Signal_Addr>402719240</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_temperature</Signal_Name>
+    <Signal_Addr>402719491</Signal_Addr>
+    <Signal_SBit>8</Signal_SBit>
+    <Signal_Size>8</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>U</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>255</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage1</Signal_Name>
+    <Signal_Addr>402719492</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage2</Signal_Name>
+    <Signal_Addr>402719492</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage3</Signal_Name>
+    <Signal_Addr>402719492</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage4</Signal_Name>
+    <Signal_Addr>402719492</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage5</Signal_Name>
+    <Signal_Addr>402719493</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage6</Signal_Name>
+    <Signal_Addr>402719493</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage7</Signal_Name>
+    <Signal_Addr>402719493</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage8</Signal_Name>
+    <Signal_Addr>402719493</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage9</Signal_Name>
+    <Signal_Addr>402719494</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage10</Signal_Name>
+    <Signal_Addr>402719494</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage11</Signal_Name>
+    <Signal_Addr>402719494</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage12</Signal_Name>
+    <Signal_Addr>402719494</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage13</Signal_Name>
+    <Signal_Addr>402719495</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage14</Signal_Name>
+    <Signal_Addr>402719495</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage15</Signal_Name>
+    <Signal_Addr>402719495</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage16</Signal_Name>
+    <Signal_Addr>402719495</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage17</Signal_Name>
+    <Signal_Addr>402719496</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage18</Signal_Name>
+    <Signal_Addr>402719496</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage19</Signal_Name>
+    <Signal_Addr>402719496</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_temperature</Signal_Name>
+    <Signal_Addr>402719747</Signal_Addr>
+    <Signal_SBit>8</Signal_SBit>
+    <Signal_Size>8</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>-50</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>255</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage1</Signal_Name>
+    <Signal_Addr>402719748</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage2</Signal_Name>
+    <Signal_Addr>402719748</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage3</Signal_Name>
+    <Signal_Addr>402719748</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage4</Signal_Name>
+    <Signal_Addr>402719748</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage5</Signal_Name>
+    <Signal_Addr>402719749</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage6</Signal_Name>
+    <Signal_Addr>402719749</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage7</Signal_Name>
+    <Signal_Addr>402719749</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage8</Signal_Name>
+    <Signal_Addr>402719749</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage9</Signal_Name>
+    <Signal_Addr>402719750</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage10</Signal_Name>
+    <Signal_Addr>402719750</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage11</Signal_Name>
+    <Signal_Addr>402719750</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage12</Signal_Name>
+    <Signal_Addr>402719750</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage13</Signal_Name>
+    <Signal_Addr>402719751</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage14</Signal_Name>
+    <Signal_Addr>402719751</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage15</Signal_Name>
+    <Signal_Addr>402719751</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage16</Signal_Name>
+    <Signal_Addr>402719751</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage17</Signal_Name>
+    <Signal_Addr>402719752</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage18</Signal_Name>
+    <Signal_Addr>402719752</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage19</Signal_Name>
+    <Signal_Addr>402719752</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage20</Signal_Name>
+    <Signal_Addr>402719752</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_temperature</Signal_Name>
+    <Signal_Addr>402720003</Signal_Addr>
+    <Signal_SBit>8</Signal_SBit>
+    <Signal_Size>8</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>1</Signal_Factor>
+    <Signal_Offset>-50</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>255</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage1</Signal_Name>
+    <Signal_Addr>402720004</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage2</Signal_Name>
+    <Signal_Addr>402720004</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage3</Signal_Name>
+    <Signal_Addr>402720004</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage4</Signal_Name>
+    <Signal_Addr>402720004</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage5</Signal_Name>
+    <Signal_Addr>402720005</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage6</Signal_Name>
+    <Signal_Addr>402720005</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage7</Signal_Name>
+    <Signal_Addr>402720005</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage8</Signal_Name>
+    <Signal_Addr>402720005</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage9</Signal_Name>
+    <Signal_Addr>402720006</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage10</Signal_Name>
+    <Signal_Addr>402720006</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage11</Signal_Name>
+    <Signal_Addr>402720006</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage12</Signal_Name>
+    <Signal_Addr>402720006</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage13</Signal_Name>
+    <Signal_Addr>402720007</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage14</Signal_Name>
+    <Signal_Addr>402720007</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage15</Signal_Name>
+    <Signal_Addr>402720007</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage16</Signal_Name>
+    <Signal_Addr>402720007</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage17</Signal_Name>
+    <Signal_Addr>402720008</Signal_Addr>
+    <Signal_SBit>0</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage18</Signal_Name>
+    <Signal_Addr>402720008</Signal_Addr>
+    <Signal_SBit>16</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage19</Signal_Name>
+    <Signal_Addr>402720008</Signal_Addr>
+    <Signal_SBit>32</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+  <CAN_Safety_Info>
+    <File_Name>D:\02. Project\03. ABT\greenPuzzleKona.mdbc</File_Name>
+    <CAN_Use>False</CAN_Use>
+    <Signal_Name>Slave_BMS_Cell_Voltage20</Signal_Name>
+    <Signal_Addr>402720008</Signal_Addr>
+    <Signal_SBit>48</Signal_SBit>
+    <Signal_Size>16</Signal_Size>
+    <Signal_ByteOrder>L</Signal_ByteOrder>
+    <Signal_Type>S</Signal_Type>
+    <Signal_Factor>0</Signal_Factor>
+    <Signal_Offset>0</Signal_Offset>
+    <Signal_Min>0</Signal_Min>
+    <Signal_Max>65535</Signal_Max>
+    <Signal_Unit />
+    <Signal_Comment />
+    <CAN_Safty_Upper>0</CAN_Safty_Upper>
+    <CAN_Safty_Lower>0</CAN_Safty_Lower>
+    <CAN_Cut_Upper>0</CAN_Cut_Upper>
+    <CAN_Cut_Lower>0</CAN_Cut_Lower>
+    <CODE_NO>-1</CODE_NO>
+    <CODE_Name />
+    <CODE_Desc />
+  </CAN_Safety_Info>
+</Recipe_Data>

@@ -1,0 +1,755 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<frmSystem_Setting>
+		<CtrlType>Form</CtrlType>
+		<CtrlName>frmSystem_Setting</CtrlName>
+		<CtrlText>ABTProV2 - 설비 설정</CtrlText>
+		<CtrlKOR>ABTProV2 - 설비 설정</CtrlKOR>
+		<CtrlENG>ABTProV2 - Device Setting</CtrlENG>
+		<CtrlCHN>ABTProV2 - Device Setting</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Set_BD</CtrlName>
+		<CtrlText>     충/방전기(보드) 설정</CtrlText>
+		<CtrlKOR>     충/방전기(보드) 설정</CtrlKOR>
+		<CtrlENG>     Cycler Setting</CtrlENG>
+		<CtrlCHN>     Cycler Setting</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_Use</CtrlName>
+		<CtrlText>사용여부</CtrlText>
+		<CtrlKOR>사용여부</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_Type</CtrlName>
+		<CtrlText>충/방전기 종류</CtrlText>
+		<CtrlKOR>충/방전기 종류</CtrlKOR>
+		<CtrlENG>Type</CtrlENG>
+		<CtrlCHN>Type</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_CH_Cnt</CtrlName>
+		<CtrlText>채널 개수</CtrlText>
+		<CtrlKOR>채널 개수</CtrlKOR>
+		<CtrlENG># of Ch</CtrlENG>
+		<CtrlCHN># of Ch</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_Addr</CtrlName>
+		<CtrlText>IP 주소</CtrlText>
+		<CtrlKOR>IP 주소</CtrlKOR>
+		<CtrlENG>IP Address</CtrlENG>
+		<CtrlCHN>IP Address</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_TCP_Port</CtrlName>
+		<CtrlText>TCP Port</CtrlText>
+		<CtrlKOR>TCP Port</CtrlKOR>
+		<CtrlENG>TCP Port</CtrlENG>
+		<CtrlCHN>TCP Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_COM_Port</CtrlName>
+		<CtrlText>COM Port</CtrlText>
+		<CtrlKOR>COM Port</CtrlKOR>
+		<CtrlENG>COM Port</CtrlENG>
+		<CtrlCHN>COM Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_BD_New</CtrlName>
+		<CtrlText>신규 추가</CtrlText>
+		<CtrlKOR>신규 추가</CtrlKOR>
+		<CtrlENG>New</CtrlENG>
+		<CtrlCHN>New</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_BD_Del</CtrlName>
+		<CtrlText>삭  제</CtrlText>
+		<CtrlKOR>삭  제</CtrlKOR>
+		<CtrlENG>Remove</CtrlENG>
+		<CtrlCHN>Remove</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Set_DAU</CtrlName>
+		<CtrlText>     DAU 설정</CtrlText>
+		<CtrlKOR>     DAU 설정</CtrlKOR>
+		<CtrlENG>     DAU Setting</CtrlENG>
+		<CtrlCHN>     DAU Setting</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DAU_Use</CtrlName>
+		<CtrlText>사용여부</CtrlText>
+		<CtrlKOR>사용여부</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DAU_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DAU_IP</CtrlName>
+		<CtrlText>IP 주소</CtrlText>
+		<CtrlKOR>IP 주소</CtrlKOR>
+		<CtrlENG>IP Address</CtrlENG>
+		<CtrlCHN>IP Address</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DAU_Port</CtrlName>
+		<CtrlText>TCP Port</CtrlText>
+		<CtrlKOR>TCP Port</CtrlKOR>
+		<CtrlENG>TCP Port</CtrlENG>
+		<CtrlCHN>TCP Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_DAU_New</CtrlName>
+		<CtrlText>신규 추가</CtrlText>
+		<CtrlKOR>신규 추가</CtrlKOR>
+		<CtrlENG>New</CtrlENG>
+		<CtrlCHN>New</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_DAU_Del</CtrlName>
+		<CtrlText>삭  제</CtrlText>
+		<CtrlKOR>삭  제</CtrlKOR>
+		<CtrlENG>Remove</CtrlENG>
+		<CtrlCHN>Remove</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Set_BMS</CtrlName>
+		<CtrlText>     BMS 설정</CtrlText>
+		<CtrlKOR>     BMS 설정</CtrlKOR>
+		<CtrlENG>     BMS Setting</CtrlENG>
+		<CtrlCHN>     BMS Setting</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BMS_Use</CtrlName>
+		<CtrlText>사용여부</CtrlText>
+		<CtrlKOR>사용여부</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BMS_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BMS_Protocol</CtrlName>
+		<CtrlText>통신 종류</CtrlText>
+		<CtrlKOR>통신 종류</CtrlKOR>
+		<CtrlENG>Protocol</CtrlENG>
+		<CtrlCHN>Protocol</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BMS_COMM_Type</CtrlName>
+		<CtrlText>통신 방식</CtrlText>
+		<CtrlKOR>통신 방식</CtrlKOR>
+		<CtrlENG>Comm. Type</CtrlENG>
+		<CtrlCHN>Comm. Type</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BMS_IP</CtrlName>
+		<CtrlText>IP 주소</CtrlText>
+		<CtrlKOR>IP 주소</CtrlKOR>
+		<CtrlENG>IP Address</CtrlENG>
+		<CtrlCHN>IP Address</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BMS_TCP_Port</CtrlName>
+		<CtrlText>TCP Port</CtrlText>
+		<CtrlKOR>TCP Port</CtrlKOR>
+		<CtrlENG>TCP Port</CtrlENG>
+		<CtrlCHN>TCP Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BMS_Com_Port</CtrlName>
+		<CtrlText>COM Port</CtrlText>
+		<CtrlKOR>COM Port</CtrlKOR>
+		<CtrlENG>COM Port</CtrlENG>
+		<CtrlCHN>COM Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_BMS_New</CtrlName>
+		<CtrlText>신규 추가</CtrlText>
+		<CtrlKOR>신규 추가</CtrlKOR>
+		<CtrlENG>New</CtrlENG>
+		<CtrlCHN>New</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_BMS_Del</CtrlName>
+		<CtrlText>삭  제</CtrlText>
+		<CtrlKOR>삭  제</CtrlKOR>
+		<CtrlENG>Remove</CtrlENG>
+		<CtrlCHN>Remove</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Set_MBT</CtrlName>
+		<CtrlText>     MBT 설정</CtrlText>
+		<CtrlKOR>     MBT 설정</CtrlKOR>
+		<CtrlENG>     MBT Setting</CtrlENG>
+		<CtrlCHN>     MBT Setting</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_MBT_Use</CtrlName>
+		<CtrlText>사용여부</CtrlText>
+		<CtrlKOR>사용여부</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_MBT_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_MBT_IP</CtrlName>
+		<CtrlText>IP 주소</CtrlText>
+		<CtrlKOR>IP 주소</CtrlKOR>
+		<CtrlENG>IP Address</CtrlENG>
+		<CtrlCHN>IP Address</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_MBT_Port</CtrlName>
+		<CtrlText>TCP Port</CtrlText>
+		<CtrlKOR>TCP Port</CtrlKOR>
+		<CtrlENG>TCP Port</CtrlENG>
+		<CtrlCHN>TCP Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_MBT_New</CtrlName>
+		<CtrlText>신규 추가</CtrlText>
+		<CtrlKOR>신규 추가</CtrlKOR>
+		<CtrlENG>New</CtrlENG>
+		<CtrlCHN>New</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_MBT_Del</CtrlName>
+		<CtrlText>삭  제</CtrlText>
+		<CtrlKOR>삭  제</CtrlKOR>
+		<CtrlENG>Remove</CtrlENG>
+		<CtrlCHN>Remove</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Set_DAQ</CtrlName>
+		<CtrlText>     DAQ 설정</CtrlText>
+		<CtrlKOR>     DAQ 설정</CtrlKOR>
+		<CtrlENG>     DAQ Setting</CtrlENG>
+		<CtrlCHN>     DAQ Setting</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DAQ_Use</CtrlName>
+		<CtrlText>사용여부</CtrlText>
+		<CtrlKOR>사용여부</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DAQ_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DAQ_COMM_Type</CtrlName>
+		<CtrlText>통신 방식</CtrlText>
+		<CtrlKOR>통신 방식</CtrlKOR>
+		<CtrlENG>Comm. Type</CtrlENG>
+		<CtrlCHN>Comm. Type</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DAQ_IP</CtrlName>
+		<CtrlText>IP 주소</CtrlText>
+		<CtrlKOR>IP 주소</CtrlKOR>
+		<CtrlENG>IP Address</CtrlENG>
+		<CtrlCHN>IP Address</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DAQ_TCP_Port</CtrlName>
+		<CtrlText>TCP Port</CtrlText>
+		<CtrlKOR>TCP Port</CtrlKOR>
+		<CtrlENG>TCP Port</CtrlENG>
+		<CtrlCHN>TCP Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DAQ_COM_Port</CtrlName>
+		<CtrlText>COM Port</CtrlText>
+		<CtrlKOR>COM Port</CtrlKOR>
+		<CtrlENG>COM Port</CtrlENG>
+		<CtrlCHN>COM Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_DAQ_New</CtrlName>
+		<CtrlText>신규 추가</CtrlText>
+		<CtrlKOR>신규 추가</CtrlKOR>
+		<CtrlENG>New</CtrlENG>
+		<CtrlCHN>New</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_DAQ_Del</CtrlName>
+		<CtrlText>삭  제</CtrlText>
+		<CtrlKOR>삭  제</CtrlKOR>
+		<CtrlENG>Remove</CtrlENG>
+		<CtrlCHN>Remove</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Set_Insulate</CtrlName>
+		<CtrlText>     Insulation Tester 설정</CtrlText>
+		<CtrlKOR>     Insulation Tester 설정</CtrlKOR>
+		<CtrlENG>     Insulation Tester Setting</CtrlENG>
+		<CtrlCHN>     Insulation Tester Setting</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Insulate_Use</CtrlName>
+		<CtrlText>사용여부</CtrlText>
+		<CtrlKOR>사용여부</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Insulate_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Insulate_IP</CtrlName>
+		<CtrlText>IP 주소</CtrlText>
+		<CtrlKOR>IP 주소</CtrlKOR>
+		<CtrlENG>IP Address</CtrlENG>
+		<CtrlCHN>IP Address</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Insulate_Port</CtrlName>
+		<CtrlText>TCP Port</CtrlText>
+		<CtrlKOR>TCP Port</CtrlKOR>
+		<CtrlENG>TCP Port</CtrlENG>
+		<CtrlCHN>TCP Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Insulate_New</CtrlName>
+		<CtrlText>신규 추가</CtrlText>
+		<CtrlKOR>신규 추가</CtrlKOR>
+		<CtrlENG>New</CtrlENG>
+		<CtrlCHN>New</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Insulate_Del</CtrlName>
+		<CtrlText>삭  제</CtrlText>
+		<CtrlKOR>삭  제</CtrlKOR>
+		<CtrlENG>Remove</CtrlENG>
+		<CtrlCHN>Remove</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Set_MxZ</CtrlName>
+		<CtrlText>     MxZ 설정</CtrlText>
+		<CtrlKOR>     MxZ 설정</CtrlKOR>
+		<CtrlENG>     MxZ Setting</CtrlENG>
+		<CtrlCHN>     MxZ Setting</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_MxZ_Use</CtrlName>
+		<CtrlText>사용여부</CtrlText>
+		<CtrlKOR>사용여부</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_MxZ_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_MxZ_ComPort</CtrlName>
+		<CtrlText>COM Port</CtrlText>
+		<CtrlKOR>COM Port</CtrlKOR>
+		<CtrlENG>COM Port</CtrlENG>
+		<CtrlCHN>COM Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_MxZ_New</CtrlName>
+		<CtrlText>신규 추가</CtrlText>
+		<CtrlKOR>신규 추가</CtrlKOR>
+		<CtrlENG>New</CtrlENG>
+		<CtrlCHN>New</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_MxZ_Del</CtrlName>
+		<CtrlText>삭  제</CtrlText>
+		<CtrlKOR>삭  제</CtrlKOR>
+		<CtrlENG>Remove</CtrlENG>
+		<CtrlCHN>Remove</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Set_DMM</CtrlName>
+		<CtrlText>     DMM 설정</CtrlText>
+		<CtrlKOR>     DMM 설정</CtrlKOR>
+		<CtrlENG>     DMM Setting</CtrlENG>
+		<CtrlCHN>     DMM Setting</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DMM_Use</CtrlName>
+		<CtrlText>사용여부</CtrlText>
+		<CtrlKOR>사용여부</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DMM_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DMM_COMM_Type</CtrlName>
+		<CtrlText>통신 방식</CtrlText>
+		<CtrlKOR>통신 방식</CtrlKOR>
+		<CtrlENG>Comm. Type</CtrlENG>
+		<CtrlCHN>Comm. Type</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DMM_IP</CtrlName>
+		<CtrlText>IP 주소</CtrlText>
+		<CtrlKOR>IP 주소</CtrlKOR>
+		<CtrlENG>IP Address</CtrlENG>
+		<CtrlCHN>IP Address</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DMM_Port</CtrlName>
+		<CtrlText>TCP Port</CtrlText>
+		<CtrlKOR>TCP Port</CtrlKOR>
+		<CtrlENG>TCP Port</CtrlENG>
+		<CtrlCHN>TCP Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DMM_COM_Port</CtrlName>
+		<CtrlText>COM Port</CtrlText>
+		<CtrlKOR>COM Port</CtrlKOR>
+		<CtrlENG>COM Port</CtrlENG>
+		<CtrlCHN>COM Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_DMM_New</CtrlName>
+		<CtrlText>신규 추가</CtrlText>
+		<CtrlKOR>신규 추가</CtrlKOR>
+		<CtrlENG>New</CtrlENG>
+		<CtrlCHN>New</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_DMM_Del</CtrlName>
+		<CtrlText>삭  제</CtrlText>
+		<CtrlKOR>삭  제</CtrlKOR>
+		<CtrlENG>Remove</CtrlENG>
+		<CtrlCHN>Remove</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Set_MUX</CtrlName>
+		<CtrlText>     MUX 설정</CtrlText>
+		<CtrlKOR>     MUX 설정</CtrlKOR>
+		<CtrlENG>     MUX Setting</CtrlENG>
+		<CtrlCHN>     MUX Setting</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_MUX_Use</CtrlName>
+		<CtrlText>사용여부</CtrlText>
+		<CtrlKOR>사용여부</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_MUX_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_MUX_IP</CtrlName>
+		<CtrlText>IP 주소</CtrlText>
+		<CtrlKOR>IP 주소</CtrlKOR>
+		<CtrlENG>IP Address</CtrlENG>
+		<CtrlCHN>IP Address</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_MUX_Port</CtrlName>
+		<CtrlText>TCP Port</CtrlText>
+		<CtrlKOR>TCP Port</CtrlKOR>
+		<CtrlENG>TCP Port</CtrlENG>
+		<CtrlCHN>TCP Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_MUX_New</CtrlName>
+		<CtrlText>신규 추가</CtrlText>
+		<CtrlKOR>신규 추가</CtrlKOR>
+		<CtrlENG>New</CtrlENG>
+		<CtrlCHN>New</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_MUX_Del</CtrlName>
+		<CtrlText>삭  제</CtrlText>
+		<CtrlKOR>삭  제</CtrlKOR>
+		<CtrlENG>Remove</CtrlENG>
+		<CtrlCHN>Remove</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Set_Chamber</CtrlName>
+		<CtrlText>     Chamber 설정</CtrlText>
+		<CtrlKOR>     Chamber 설정</CtrlKOR>
+		<CtrlENG>     Chamber Setting</CtrlENG>
+		<CtrlCHN>     Chamber Setting</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Chamber_Use</CtrlName>
+		<CtrlText>사용여부</CtrlText>
+		<CtrlKOR>사용여부</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Chamber_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Chamber_COMM_Type</CtrlName>
+		<CtrlText>통신 방식</CtrlText>
+		<CtrlKOR>통신 방식</CtrlKOR>
+		<CtrlENG>Comm. Type</CtrlENG>
+		<CtrlCHN>Comm. Type</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Chamber_IP</CtrlName>
+		<CtrlText>IP 주소</CtrlText>
+		<CtrlKOR>IP 주소</CtrlKOR>
+		<CtrlENG>IP Address</CtrlENG>
+		<CtrlCHN>IP Address</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Chamber_TCP_Port</CtrlName>
+		<CtrlText>TCP Port</CtrlText>
+		<CtrlKOR>TCP Port</CtrlKOR>
+		<CtrlENG>TCP Port</CtrlENG>
+		<CtrlCHN>TCP Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Chamber_COM_Port</CtrlName>
+		<CtrlText>COM Port</CtrlText>
+		<CtrlKOR>COM Port</CtrlKOR>
+		<CtrlENG>COM Port</CtrlENG>
+		<CtrlCHN>COM Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Chamber_New</CtrlName>
+		<CtrlText>신규 추가</CtrlText>
+		<CtrlKOR>신규 추가</CtrlKOR>
+		<CtrlENG>New</CtrlENG>
+		<CtrlCHN>New</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Chamber_Del</CtrlName>
+		<CtrlText>삭  제</CtrlText>
+		<CtrlKOR>삭  제</CtrlKOR>
+		<CtrlENG>Remove</CtrlENG>
+		<CtrlCHN>Remove</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Set_Chiller</CtrlName>
+		<CtrlText>     Chiller 설정</CtrlText>
+		<CtrlKOR>     Chiller 설정</CtrlKOR>
+		<CtrlENG>     Chiller Setting</CtrlENG>
+		<CtrlCHN>     Chiller Setting</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Chiller_Use</CtrlName>
+		<CtrlText>사용여부</CtrlText>
+		<CtrlKOR>사용여부</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Chiller_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Chiller_COMM_Type</CtrlName>
+		<CtrlText>통신 방식</CtrlText>
+		<CtrlKOR>통신 방식</CtrlKOR>
+		<CtrlENG>Comm. Type</CtrlENG>
+		<CtrlCHN>Comm. Type</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Chiller_IP</CtrlName>
+		<CtrlText>IP 주소</CtrlText>
+		<CtrlKOR>IP 주소</CtrlKOR>
+		<CtrlENG>IP Address</CtrlENG>
+		<CtrlCHN>IP Address</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Chiller_TCP_Port</CtrlName>
+		<CtrlText>TCP Port</CtrlText>
+		<CtrlKOR>TCP Port</CtrlKOR>
+		<CtrlENG>TCP Port</CtrlENG>
+		<CtrlCHN>TCP Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Chiller_COM_Port</CtrlName>
+		<CtrlText>COM Port</CtrlText>
+		<CtrlKOR>COM Port</CtrlKOR>
+		<CtrlENG>COM Port</CtrlENG>
+		<CtrlCHN>COM Port</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Chiller_New</CtrlName>
+		<CtrlText>신규 추가</CtrlText>
+		<CtrlKOR>신규 추가</CtrlKOR>
+		<CtrlENG>New</CtrlENG>
+		<CtrlCHN>New</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Chiller_Del</CtrlName>
+		<CtrlText>삭  제</CtrlText>
+		<CtrlKOR>삭  제</CtrlKOR>
+		<CtrlENG>Remove</CtrlENG>
+		<CtrlCHN>Remove</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Init</CtrlName>
+		<CtrlText>전체 초기화</CtrlText>
+		<CtrlKOR>전체 초기화</CtrlKOR>
+		<CtrlENG>Reset All</CtrlENG>
+		<CtrlCHN>Reset All</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Ok</CtrlName>
+		<CtrlText>전체 저장</CtrlText>
+		<CtrlKOR>전체 저장</CtrlKOR>
+		<CtrlENG>Save All</CtrlENG>
+		<CtrlCHN>Save All</CtrlCHN>
+	</frmSystem_Setting>
+	<frmSystem_Setting>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Cancel</CtrlName>
+		<CtrlText>닫   기</CtrlText>
+		<CtrlKOR>닫   기</CtrlKOR>
+		<CtrlENG>Close</CtrlENG>
+		<CtrlCHN>Close</CtrlCHN>
+	</frmSystem_Setting>
+</Language_Set>

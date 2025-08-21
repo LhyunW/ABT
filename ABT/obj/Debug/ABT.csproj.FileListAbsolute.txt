@@ -1,0 +1,144 @@
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\Schedule\Define_Recipe.xml
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\Define\Define_System_Setting.xml
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\ABT.exe.config
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\ABT.exe
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\ABT.pdb
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmInput_Text.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmRecipe.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.Mainframe.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmRecipe_List.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.Properties.Resources.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.ucBoard_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.ucChannel_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.csproj.GenerateResource.cache
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.csproj.CoreCompileInputs.cache
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.exe
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.pdb
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.csproj.AssemblyReference.cache
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmSystem_Link.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmSystem_Setting.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\Define\Define_System_Link.xml
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\Define\Define_System_Link.xml
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\Schedule\Define_Recipe.xml
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\Define\Define_System_Setting.xml
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\ABT.exe.config
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\ABT.exe
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\ABT.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmInput_Text.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmRecipe.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmSystem_Link.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmSystem_Setting.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.Mainframe.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.frmRecipe_List.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.Properties.Resources.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.ucBoard_Status.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.ucChannel_Status.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.ucChannel_Detail.resources
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.csproj.GenerateResource.cache
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.csproj.CoreCompileInputs.cache
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.exe
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\MinTech.Device.ZIM.dll
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\Multimedia.dll
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\MinTech.Device.ZIM.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\bin\Debug\Multimedia.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.csproj.CopyComplete
+C:\Work\ABT\SourceCode\ABT\ABT\ABT\obj\Debug\ABT.csprojAssemblyReference.cache
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\MinTech.Device.ZIM.dll
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\Multimedia.dll
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\MinTech.Device.ZIM.pdb
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\Multimedia.pdb
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.csproj.CopyComplete
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\ScottPlot.dll
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\ScottPlot.WinForms.dll
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\System.Drawing.Common.dll
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\System.ValueTuple.dll
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\ScottPlot.xml
+D:\02. Project\03. ABT\02. Source\ABT\ABT\bin\Debug\System.ValueTuple.xml
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmEMG_Msg.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmError_Clear.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmGraph_Realtime.resources
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\Define\Define_System_Link.xml
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\Schedule\Define_Recipe.xml
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\Define\Define_System_Setting.xml
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\MinTech.Device.ZIM.dll
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\Multimedia.dll
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\ScottPlot.dll
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\ScottPlot.WinForms.dll
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\System.Drawing.Common.dll
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\System.ValueTuple.dll
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\MinTech.Device.ZIM.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\Multimedia.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\ScottPlot.xml
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\System.ValueTuple.xml
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmInput_Text.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmRecipe.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmSystem_Link.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmSystem_Setting.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmEMG_Msg.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmError_Clear.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmGraph_Realtime.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.Mainframe.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmRecipe_List.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.Properties.Resources.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.ucBoard_Status.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.ucChannel_Status.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.csproj.GenerateResource.cache
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.csproj.CoreCompileInputs.cache
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.csproj.CopyComplete
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\Define\Define_System_Link.xml
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\Schedule\Define_Recipe.xml
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\Define\Define_System_Setting.xml
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\ABT.exe.config
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\ABT.exe
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\ABT.pdb
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\MinTech.Device.ZIM.dll
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\Multimedia.dll
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\ScottPlot.dll
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\ScottPlot.WinForms.dll
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\System.Drawing.Common.dll
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\System.ValueTuple.dll
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\MinTech.Device.ZIM.pdb
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\Multimedia.pdb
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\ScottPlot.xml
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\bin\Debug\System.ValueTuple.xml
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.csproj.AssemblyReference.cache
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.frmInput_Text.resources
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.frmRecipe.resources
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.frmSystem_Link.resources
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.frmSystem_Setting.resources
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.frmEMG_Msg.resources
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.frmError_Clear.resources
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.frmGraph_Realtime.resources
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.Mainframe.resources
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.frmRecipe_List.resources
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.Properties.Resources.resources
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.ucBoard_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.ucChannel_Status.resources
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.ucChannel_Detail.resources
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.csproj.GenerateResource.cache
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.csproj.CoreCompileInputs.cache
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.csproj.CopyComplete
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.exe
+D:\02. Project\03. ABT\02. Source\ABT_B\ABT\obj\Debug\ABT.pdb
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmRecipe_View.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmRecipe_View.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.ucNyquistPlot.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.ucBodePLot.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmGraph_RealTime_Set.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmMDBC_CAN.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.frmSplash.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmGraph_RealTime_Set.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmSplash.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.frmMDBC_CAN.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.ucBodePLot.resources
+D:\02. Project\03. ABT\02. Source\ABT\ABT\obj\Debug\ABT.ucNyquistPlot.resources
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABT.csprojAssemblyReference.cache
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\ABTProV2.exe.config
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\ABTProV2.exe
+C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\ABTProV2.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABTProV2.exe
+C:\Work\ABT\SourceCode\ABT\ABT\obj\Debug\ABTProV2.pdb

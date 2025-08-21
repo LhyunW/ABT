@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<ucBoard_Status>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>gb_ControlStatus</CtrlName>
+		<CtrlText>제어 보드 상태</CtrlText>
+		<CtrlKOR>제어 보드 상태</CtrlKOR>
+		<CtrlENG>Cycler Status</CtrlENG>
+		<CtrlCHN>Cycler Status</CtrlCHN>
+	</ucBoard_Status>
+	<ucBoard_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>Board No</CtrlENG>
+		<CtrlCHN>Board No</CtrlCHN>
+	</ucBoard_Status>
+	<ucBoard_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_State</CtrlName>
+		<CtrlText>연결 상태</CtrlText>
+		<CtrlKOR>연결 상태</CtrlKOR>
+		<CtrlENG>Status</CtrlENG>
+		<CtrlCHN>Status</CtrlCHN>
+	</ucBoard_Status>
+	<ucBoard_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_CH_Cnt</CtrlName>
+		<CtrlText>전체 채널 수</CtrlText>
+		<CtrlKOR>전체 채널 수</CtrlKOR>
+		<CtrlENG>Total Channels</CtrlENG>
+		<CtrlCHN>Total Channels</CtrlCHN>
+	</ucBoard_Status>
+	<ucBoard_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_CH_WaitCnt</CtrlName>
+		<CtrlText>대기 채널 수</CtrlText>
+		<CtrlKOR>대기 채널 수</CtrlKOR>
+		<CtrlENG>Waiting Channels</CtrlENG>
+		<CtrlCHN>Waiting Channels</CtrlCHN>
+	</ucBoard_Status>
+	<ucBoard_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_CH_WorkCnt</CtrlName>
+		<CtrlText>작업 채널 수</CtrlText>
+		<CtrlKOR>작업 채널 수</CtrlKOR>
+		<CtrlENG>Working Channels</CtrlENG>
+		<CtrlCHN>Working Channels</CtrlCHN>
+	</ucBoard_Status>
+	<ucBoard_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_Addr</CtrlName>
+		<CtrlText>IP Address</CtrlText>
+		<CtrlKOR>IP Address</CtrlKOR>
+		<CtrlENG>IP Address</CtrlENG>
+		<CtrlCHN>IP Address</CtrlCHN>
+	</ucBoard_Status>
+	<ucBoard_Status>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_Spec</CtrlName>
+		<CtrlText>Spec.</CtrlText>
+		<CtrlKOR>Spec.</CtrlKOR>
+		<CtrlENG>Spec.</CtrlENG>
+		<CtrlCHN>Spec.</CtrlCHN>
+	</ucBoard_Status>
+</Language_Set>

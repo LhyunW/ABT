@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Form</CtrlType>
+		<CtrlName>frmGraph_RT_Cycler_Set</CtrlName>
+		<CtrlText>ABTProV2 - Trend Graph Setting</CtrlText>
+		<CtrlKOR>ABTProV2 - Trend Graph Setting</CtrlKOR>
+		<CtrlENG>ABTProV2 - Trend Graph Setting</CtrlENG>
+		<CtrlCHN>ABTProV2 - Trend Graph Setting</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Edit</CtrlName>
+		<CtrlText>Trend Graph Setting</CtrlText>
+		<CtrlKOR>Trend Graph Setting</CtrlKOR>
+		<CtrlENG>Trend Graph Setting</CtrlENG>
+		<CtrlCHN>Trend Graph Setting</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_Grid_Use</CtrlName>
+		<CtrlText>Grid Enable</CtrlText>
+		<CtrlKOR>Grid Enable</CtrlKOR>
+		<CtrlENG>Grid Enable</CtrlENG>
+		<CtrlCHN>Grid Enable</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_Volt_Color</CtrlName>
+		<CtrlText>Voltage Color</CtrlText>
+		<CtrlKOR>Voltage Color</CtrlKOR>
+		<CtrlENG>Voltage Color</CtrlENG>
+		<CtrlCHN>Voltage Color</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_Volt_Max</CtrlName>
+		<CtrlText>Voltage Max</CtrlText>
+		<CtrlKOR>Voltage Max</CtrlKOR>
+		<CtrlENG>Voltage Max</CtrlENG>
+		<CtrlCHN>Voltage Max</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_Volt_Min</CtrlName>
+		<CtrlText>Voltage Min</CtrlText>
+		<CtrlKOR>Voltage Min</CtrlKOR>
+		<CtrlENG>Voltage Min</CtrlENG>
+		<CtrlCHN>Voltage Min</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_Curr_Color</CtrlName>
+		<CtrlText>Current Color</CtrlText>
+		<CtrlKOR>Current Color</CtrlKOR>
+		<CtrlENG>Current Color</CtrlENG>
+		<CtrlCHN>Current Color</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_Curr_Max</CtrlName>
+		<CtrlText>Current Max</CtrlText>
+		<CtrlKOR>Current Max</CtrlKOR>
+		<CtrlENG>Current Max</CtrlENG>
+		<CtrlCHN>Current Max</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_Curr_Min</CtrlName>
+		<CtrlText>Current Min</CtrlText>
+		<CtrlKOR>Current Min</CtrlKOR>
+		<CtrlENG>Current Min</CtrlENG>
+		<CtrlCHN>Current Min</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_Capa_Color</CtrlName>
+		<CtrlText>Capacity Color</CtrlText>
+		<CtrlKOR>Capacity Color</CtrlKOR>
+		<CtrlENG>Capacity Color</CtrlENG>
+		<CtrlCHN>Capacity Color</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_Capa_Max</CtrlName>
+		<CtrlText>Capacity Max</CtrlText>
+		<CtrlKOR>Capacity Max</CtrlKOR>
+		<CtrlENG>Capacity Max</CtrlENG>
+		<CtrlCHN>Capacity Max</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_Capa_Min</CtrlName>
+		<CtrlText>Capacity Min</CtrlText>
+		<CtrlKOR>Capacity Min</CtrlKOR>
+		<CtrlENG>Capacity Min</CtrlENG>
+		<CtrlCHN>Capacity Min</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Save</CtrlName>
+		<CtrlText>Apply</CtrlText>
+		<CtrlKOR>Apply</CtrlKOR>
+		<CtrlENG>Apply</CtrlENG>
+		<CtrlCHN>Apply</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Close</CtrlName>
+		<CtrlText>Close</CtrlText>
+		<CtrlKOR>Close</CtrlKOR>
+		<CtrlENG>Close</CtrlENG>
+		<CtrlCHN>Close</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+</Language_Set>

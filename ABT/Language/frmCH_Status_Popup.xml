@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<frmCH_Status_Popup>
+		<CtrlType>Form</CtrlType>
+		<CtrlName>frmCH_Status_Popup</CtrlName>
+	</frmCH_Status_Popup>
+	<frmCH_Status_Popup>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Alarm_Clear</CtrlName>
+		<CtrlText>알람 해지</CtrlText>
+		<CtrlKOR>알람 해지</CtrlKOR>
+		<CtrlENG>Clear Alarm</CtrlENG>
+		<CtrlCHN>Clear Alarm</CtrlCHN>
+	</frmCH_Status_Popup>
+	<frmCH_Status_Popup>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Work_Continuous</CtrlName>
+		<CtrlText>작업 계속</CtrlText>
+		<CtrlKOR>작업 계속</CtrlKOR>
+		<CtrlENG>Resume Work</CtrlENG>
+		<CtrlCHN>Resume Work</CtrlCHN>
+	</frmCH_Status_Popup>
+	<frmCH_Status_Popup>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Work_NextStep</CtrlName>
+		<CtrlText>다음 Step</CtrlText>
+		<CtrlKOR>다음 Step</CtrlKOR>
+		<CtrlENG>Next Step</CtrlENG>
+		<CtrlCHN>Next Step</CtrlCHN>
+	</frmCH_Status_Popup>
+	<frmCH_Status_Popup>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Work_Stop</CtrlName>
+		<CtrlText>작업 중지</CtrlText>
+		<CtrlKOR>작업 중지</CtrlKOR>
+		<CtrlENG>Stop Work</CtrlENG>
+		<CtrlCHN>Stop Work</CtrlCHN>
+	</frmCH_Status_Popup>
+	<frmCH_Status_Popup>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Cancel</CtrlName>
+		<CtrlText>취 소</CtrlText>
+		<CtrlKOR>취 소</CtrlKOR>
+		<CtrlENG>Cancel</CtrlENG>
+		<CtrlCHN>Cancel</CtrlCHN>
+	</frmCH_Status_Popup>
+</Language_Set>

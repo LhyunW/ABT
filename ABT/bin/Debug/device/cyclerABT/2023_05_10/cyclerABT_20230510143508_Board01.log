@@ -1,0 +1,25 @@
+﻿Created at 2023-05-10 14:35:08
+IP Address = 192.168.1.20
+IP Port = 10004
+Channel Count = 2
+Channel Start Index = 0
+-------------------------------------------------
+Ping OK, 2023-05-10 14:35:08.462
+Ping OK, 2023-05-10 14:35:08.463
+Ping OK, 2023-05-10 14:35:08.464
+Ping OK, 2023-05-10 14:35:08.465
+Read Socket, 2023-05-10 14-35-08.472, CommErr [1.Cycler ON/OFF, 2.Network Err, 3. End Comm, 4.ETC.]
+Ping Send, 2023-05-10 14:35:08.846
+Ping OK, 2023-05-10 14:35:08.850
+Ping Send, 2023-05-10 14:35:09.846
+Ping OK, 2023-05-10 14:35:09.850
+Ping Send, 2023-05-10 14:35:10.846
+Ping OK, 2023-05-10 14:35:10.859
+Ping Send, 2023-05-10 14:35:11.845
+Ping OK, 2023-05-10 14:35:11.848
+Ping Send, 2023-05-10 14:35:12.846
+Ping OK, 2023-05-10 14:35:12.851
+[TX - Read Version Information 0x3020 : 2023-05-10 14:35:12.852] EF EF EF EF EF EF EF EF 08 00 00 00 01 01 20 30 EE EE
+[TX - Get DC Channel Config 0x3018 : 2023-05-10 14:35:12.852] EF EF EF EF EF EF EF EF 08 00 00 02 01 01 18 30 EE EE
+  >> T, 0x3001 - StandBy, 2023-05-10 14:35:12.853
+  >> T, 0x3001 - StandBy, 2023-05-10 14:35:12.853

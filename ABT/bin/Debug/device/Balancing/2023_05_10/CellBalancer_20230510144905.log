@@ -1,0 +1,4109 @@
+﻿Created at 2023-05-10 14:49:05
+-------------------------------------------------
+  >> T, 2023-05-10 14:51:02.856] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:02.913] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:03.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:04.820] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:05.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:06.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:07.820] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:08.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:09.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:10.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:11.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:12.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:13.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:14.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:15.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:16.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:17.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:18.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:19.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:20.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:21.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:22.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:23.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:24.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:25.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:26.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:27.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:28.818] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:29.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:30.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:31.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:32.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:33.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:34.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:35.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:36.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:37.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:38.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:39.838] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:40.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:41.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:42.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:43.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:44.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:45.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:46.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:47.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:48.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:49.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:50.820] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:51.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:52.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:53.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:54.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:55.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:56.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:57.816] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:58.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:51:59.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:00.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:01.818] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:02.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:03.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:04.820] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:05.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:06.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:07.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:08.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:09.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:10.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:11.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:12.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:13.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:14.835] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:15.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:16.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:17.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:18.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:19.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:20.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:21.819] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:22.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:23.818] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:24.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:25.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:26.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:27.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:28.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:29.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:30.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:31.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:32.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:33.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:34.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:35.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:36.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:37.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:38.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:39.818] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:40.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:41.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:42.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:43.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:44.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:45.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:46.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:47.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:48.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:49.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:50.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:51.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:52.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:53.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:54.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:55.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:56.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:57.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:58.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:52:59.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:00.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:01.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:02.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:03.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:04.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:05.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:06.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:07.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:08.822] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:09.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:10.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:11.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:12.822] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:13.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:14.835] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:15.837] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:16.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:17.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:18.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:19.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:20.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:21.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:22.822] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:23.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:24.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:25.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:26.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:27.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:28.818] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:29.816] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:30.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:31.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:32.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:33.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:34.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:35.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:36.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:37.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:38.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:39.818] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:40.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:41.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:42.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:43.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:44.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:45.819] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:46.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:47.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:48.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:49.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:50.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:51.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:52.818] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:53.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:54.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:55.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:56.819] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:57.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:58.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:53:59.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:00.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:01.822] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:02.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:03.816] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:04.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:05.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:06.838] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:07.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:08.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:09.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:10.819] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:11.820] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:12.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:13.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:14.819] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:15.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:16.816] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:17.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:18.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:19.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:20.818] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:21.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:22.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:23.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:24.836] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:25.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:26.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:27.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:28.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:29.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:30.835] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:31.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:32.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:33.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:34.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:35.836] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:36.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:37.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:38.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:39.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:40.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:41.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:42.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:43.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:44.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:45.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:46.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:47.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:48.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:49.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:50.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:51.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:52.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:53.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:54.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:55.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:56.836] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:57.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:58.820] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:54:59.838] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:00.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:01.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:02.820] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:03.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:04.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:05.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:06.822] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:07.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:08.822] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:09.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:10.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:11.840] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:12.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:13.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:14.835] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:15.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:16.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:17.836] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:18.819] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:19.837] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:20.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:21.839] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:22.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:23.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:24.841] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:25.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:26.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:27.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:28.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:29.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:30.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:31.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:32.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:33.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:34.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:35.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:36.839] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:37.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:38.837] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:39.836] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:40.841] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:41.836] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:42.837] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:43.838] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:44.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:45.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:46.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:47.835] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:48.822] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:49.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:50.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:51.818] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:52.822] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:53.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:54.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:55.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:56.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:57.822] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:58.816] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:55:59.822] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:00.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:01.816] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:02.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:03.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:04.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:05.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:06.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:07.822] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:08.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:09.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:10.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:11.819] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:12.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:13.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:14.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:15.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:16.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:17.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:18.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:19.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:20.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:21.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:22.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:23.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:24.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:25.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:26.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:27.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:28.835] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:29.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:30.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:31.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:32.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:33.836] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:34.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:35.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:36.820] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:37.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:38.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:39.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:40.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:41.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:42.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:43.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:44.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:45.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:46.843] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:47.837] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:48.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:49.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:50.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:51.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:52.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:53.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:54.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:55.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:56.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:57.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:58.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:56:59.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:00.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:01.837] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:02.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:03.836] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:04.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:05.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:06.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:07.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:08.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:09.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:10.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:11.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:12.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:13.816] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:14.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:15.818] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:16.835] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:17.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:18.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:19.818] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:20.822] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:21.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:22.820] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:23.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:24.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:25.816] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:26.820] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:27.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:28.819] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:29.818] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:30.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:31.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:32.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:33.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:34.819] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:35.820] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:36.818] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:37.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:38.836] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:39.841] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:40.819] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:41.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:42.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:43.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:44.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:45.817] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:46.835] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:47.840] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:48.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:49.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:50.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:51.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:52.837] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:53.818] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:54.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:55.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:56.841] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:57.820] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:58.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:57:59.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:00.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:01.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:02.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:03.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:04.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:05.840] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:06.835] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:07.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:08.838] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:09.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:10.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:11.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:12.836] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:13.839] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:14.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:15.827] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:16.846] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:17.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:18.821] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:19.835] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:20.840] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:21.837] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:22.838] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:23.837] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:24.820] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:25.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:26.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:27.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:28.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:29.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:30.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:31.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:32.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:33.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:34.839] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:35.835] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:36.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:37.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:38.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:39.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:40.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:41.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:42.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:43.837] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:44.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:45.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:46.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:47.820] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:48.841] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:49.848] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:50.822] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:51.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:52.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:53.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:54.816] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:55.830] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:56.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:57.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:58.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:58:59.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:00.834] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:01.828] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:02.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:03.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:04.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:05.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:06.832] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:07.824] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:08.825] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:09.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:10.823] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:11.826] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:12.833] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:13.829] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:14.831] 11 10 00 06 00 02 04 04 12 00 01 47 B0
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #1, 0.000V
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:15.833] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:16.830] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:17.824] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:18.831] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:19.832] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:20.818] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:21.830] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:22.836] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:23.829] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:24.826] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:25.832] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:26.832] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:27.824] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:28.831] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:29.826] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:30.830] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:31.819] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:32.828] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:33.834] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:34.820] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:35.834] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:36.826] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:37.824] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:38.831] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:39.831] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:40.818] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:41.827] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:42.824] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:43.830] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:44.819] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:45.824] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:46.830] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:47.819] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:48.831] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:49.832] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:50.818] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:51.828] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:52.835] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:53.826] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:54.832] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:55.827] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:56.828] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:57.831] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:58.816] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 14:59:59.835] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:00.827] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:01.821] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:02.822] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:03.834] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:04.816] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:05.829] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:06.822] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:07.820] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:08.828] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:09.832] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:10.821] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:11.829] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:12.829] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:13.825] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:14.835] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:15.833] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:16.835] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:17.829] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:18.833] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:19.833] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:20.831] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:21.831] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:22.835] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:23.817] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:24.833] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:25.834] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:26.820] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:27.835] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:28.828] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:29.824] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:30.823] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:31.836] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:32.833] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:33.820] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:34.837] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:35.835] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:36.834] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:37.840] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:38.828] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:39.827] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:40.821] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:41.830] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:42.834] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:43.832] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:44.828] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:45.829] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:46.828] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:47.822] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:48.832] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:49.837] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:50.823] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:51.835] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:52.829] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:53.823] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:54.832] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:55.834] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:56.829] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:57.832] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:58.830] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:00:59.830] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:01:00.820] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:01:01.820] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> T, 2023-05-10 15:01:02.826] 11 10 00 06 00 02 04 04 10 00 01 E6 70
+  --- >> Balancing Resister = R40
+  --- >> Balancing AUX #2, 0.000V
+  --- >> Balancing AUX #4, 0.000V
+  --- >> Balancing AUX #6, 0.000V
+ 
+  >> Balancing Off, 2023-05-10 15:01:03.790] 

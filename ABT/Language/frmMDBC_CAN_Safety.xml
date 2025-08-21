@@ -1,0 +1,235 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<frmMDBC_CAN_Safety>
+		<CtrlType>Form</CtrlType>
+		<CtrlName>frmMDBC_CAN</CtrlName>
+		<CtrlText>ABTProV2 - CAN 외부 조건 설정</CtrlText>
+		<CtrlKOR>ABTProV2 - CAN 외부 조건 설정</CtrlKOR>
+		<CtrlENG>ABTProV2 - CAN Setting</CtrlENG>
+		<CtrlCHN>ABTProV2 - CAN Setting</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>bt_T_MDBC_File_Name</CtrlName>
+		<CtrlText>설정 파일</CtrlText>
+		<CtrlKOR>설정 파일</CtrlKOR>
+		<CtrlENG>CAN Setting file</CtrlENG>
+		<CtrlCHN>CAN Setting file</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_MDBC_Sel</CtrlName>
+		<CtrlText>MDBC 불러오기</CtrlText>
+		<CtrlKOR>MDBC 불러오기</CtrlKOR>
+		<CtrlENG>MDBC Load</CtrlENG>
+		<CtrlCHN>MDBC Load</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_MDBC_Accept</CtrlName>
+		<CtrlText>설정 적용</CtrlText>
+		<CtrlKOR>설정 적용</CtrlKOR>
+		<CtrlENG>Save</CtrlENG>
+		<CtrlCHN>Save</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Cancel</CtrlName>
+		<CtrlText>설정 취소</CtrlText>
+		<CtrlKOR>설정 취소</CtrlKOR>
+		<CtrlENG>Cancel</CtrlENG>
+		<CtrlCHN>Cancel</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>gb_MDBC_List</CtrlName>
+		<CtrlText>CAN Message List</CtrlText>
+		<CtrlKOR>CAN Message List</CtrlKOR>
+		<CtrlENG>CAN Message List</CtrlENG>
+		<CtrlCHN>CAN Message List</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Use</CtrlName>
+		<CtrlText>Use</CtrlText>
+		<CtrlKOR>Use</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Step_Move</CtrlName>
+		<CtrlText>분기</CtrlText>
+		<CtrlKOR>분기</CtrlKOR>
+		<CtrlENG>Move to</CtrlENG>
+		<CtrlCHN>Move to</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_No</CtrlName>
+		<CtrlText>No</CtrlText>
+		<CtrlKOR>No</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Signal_Name</CtrlName>
+		<CtrlText>Signal</CtrlText>
+		<CtrlKOR>Signal</CtrlKOR>
+		<CtrlENG>Signal</CtrlENG>
+		<CtrlCHN>Signal</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Addr</CtrlName>
+		<CtrlText>Address</CtrlText>
+		<CtrlKOR>Address</CtrlKOR>
+		<CtrlENG>Address</CtrlENG>
+		<CtrlCHN>Address</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Start_Bit</CtrlName>
+		<CtrlText>Start Bit</CtrlText>
+		<CtrlKOR>Start Bit</CtrlKOR>
+		<CtrlENG>Start Bit</CtrlENG>
+		<CtrlCHN>Start Bit</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Size</CtrlName>
+		<CtrlText>Size</CtrlText>
+		<CtrlKOR>Size</CtrlKOR>
+		<CtrlENG>Size</CtrlENG>
+		<CtrlCHN>Size</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Byte_Order</CtrlName>
+		<CtrlText>Order</CtrlText>
+		<CtrlKOR>Order</CtrlKOR>
+		<CtrlENG>Order</CtrlENG>
+		<CtrlCHN>Order</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Type</CtrlName>
+		<CtrlText>Type</CtrlText>
+		<CtrlKOR>Type</CtrlKOR>
+		<CtrlENG>Type</CtrlENG>
+		<CtrlCHN>Type</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Factor</CtrlName>
+		<CtrlText>Factor</CtrlText>
+		<CtrlKOR>Factor</CtrlKOR>
+		<CtrlENG>Factor</CtrlENG>
+		<CtrlCHN>Factor</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Offset</CtrlName>
+		<CtrlText>Offset</CtrlText>
+		<CtrlKOR>Offset</CtrlKOR>
+		<CtrlENG>Offset</CtrlENG>
+		<CtrlCHN>Offset</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Min</CtrlName>
+		<CtrlText>Min</CtrlText>
+		<CtrlKOR>Min</CtrlKOR>
+		<CtrlENG>Min</CtrlENG>
+		<CtrlCHN>Min</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Max</CtrlName>
+		<CtrlText>Max</CtrlText>
+		<CtrlKOR>Max</CtrlKOR>
+		<CtrlENG>Max</CtrlENG>
+		<CtrlCHN>Max</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Unit</CtrlName>
+		<CtrlText>Unit</CtrlText>
+		<CtrlKOR>Unit</CtrlKOR>
+		<CtrlENG>Unit</CtrlENG>
+		<CtrlCHN>Unit</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Desc</CtrlName>
+		<CtrlText>Description</CtrlText>
+		<CtrlKOR>Description</CtrlKOR>
+		<CtrlENG>Description</CtrlENG>
+		<CtrlCHN>Description</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Value</CtrlName>
+		<CtrlText>Value</CtrlText>
+		<CtrlKOR>Value</CtrlKOR>
+		<CtrlENG>Value</CtrlENG>
+		<CtrlCHN>Value</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Safty_Upper</CtrlName>
+		<CtrlText>Safety Upper</CtrlText>
+		<CtrlKOR>Safety Upper</CtrlKOR>
+		<CtrlENG>Safety Upper</CtrlENG>
+		<CtrlCHN>Safety Upper</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_Safty_Lower</CtrlName>
+		<CtrlText>Safety Lower</CtrlText>
+		<CtrlKOR>Safety Lower</CtrlKOR>
+		<CtrlENG>Safety Lower</CtrlENG>
+		<CtrlCHN>Safety Lower</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_End_Upper</CtrlName>
+		<CtrlText>End Upper</CtrlText>
+		<CtrlKOR>End Upper</CtrlKOR>
+		<CtrlENG>End Upper</CtrlENG>
+		<CtrlCHN>End Upper</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_End_Lower</CtrlName>
+		<CtrlText>End Lower</CtrlText>
+		<CtrlKOR>End Lower</CtrlKOR>
+		<CtrlENG>End Lower</CtrlENG>
+		<CtrlCHN>End Lower</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_CAN_Code</CtrlName>
+		<CtrlText>CAN Code</CtrlText>
+		<CtrlKOR>CAN Code</CtrlKOR>
+		<CtrlENG>CAN Code</CtrlENG>
+		<CtrlCHN>CAN Code</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_CAN_Name</CtrlName>
+		<CtrlText>CAN Name</CtrlText>
+		<CtrlKOR>CAN Name</CtrlKOR>
+		<CtrlENG>CAN Name</CtrlENG>
+		<CtrlCHN>CAN Name</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+	<frmMDBC_CAN_Safety>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_HD_CAN_Desc</CtrlName>
+		<CtrlText>CAN Description</CtrlText>
+		<CtrlKOR>CAN Description</CtrlKOR>
+		<CtrlENG>CAN Description</CtrlENG>
+		<CtrlCHN>CAN Description</CtrlCHN>
+	</frmMDBC_CAN_Safety>
+</Language_Set>

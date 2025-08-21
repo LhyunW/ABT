@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" standalone="yes"?>
+<AUX_Set>
+	<AUX_Info_Volt>
+		<AUX_V_Index>0</AUX_V_Index>
+		<AUX_V_Name></AUX_V_Name>
+		<AUX_V_Upper>0</AUX_V_Upper>
+		<AUX_V_Lower>0</AUX_V_Lower>
+	</AUX_Info_Volt>
+
+	<AUX_Info_Temp>
+		<AUX_T_Index>0</AUX_T_Index>
+		<AUX_T_Name></AUX_T_Name>
+		<AUX_T_Upper>0</AUX_T_Upper>
+		<AUX_T_Lower>0</AUX_T_Lower>
+	</AUX_Info_Temp>
+</AUX_Set>

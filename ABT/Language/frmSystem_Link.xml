@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<frmSystem_Link>
+		<CtrlType>Form</CtrlType>
+		<CtrlName>frmSystem_Link</CtrlName>
+		<CtrlText>ABTProV2 - 설비 연동 설정</CtrlText>
+		<CtrlKOR>ABTProV2 - 설비 연동 설정</CtrlKOR>
+		<CtrlENG>ABTProV2 - Device Link Management</CtrlENG>
+		<CtrlCHN>ABTProV2 - Device Link Management</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Base</CtrlName>
+		<CtrlText>설비 연동 설정</CtrlText>
+		<CtrlKOR>설비 연동 설정</CtrlKOR>
+		<CtrlENG>Device Link Setting</CtrlENG>
+		<CtrlCHN>Device Link Setting</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Use</CtrlName>
+		<CtrlText>사용여부</CtrlText>
+		<CtrlKOR>사용여부</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BD_No</CtrlName>
+		<CtrlText>제어 보드 번호</CtrlText>
+		<CtrlKOR>제어 보드 번호</CtrlKOR>
+		<CtrlENG>Comm. Board No</CtrlENG>
+		<CtrlCHN>Comm. Board No</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_CH_No</CtrlName>
+		<CtrlText>채널 번호</CtrlText>
+		<CtrlKOR>채널 번호</CtrlKOR>
+		<CtrlENG>Channel No</CtrlENG>
+		<CtrlCHN>Channel No</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DAQ_No</CtrlName>
+		<CtrlText>DAQ 번호</CtrlText>
+		<CtrlKOR>DAQ 번호</CtrlKOR>
+		<CtrlENG>DAQ No</CtrlENG>
+		<CtrlCHN>DAQ No</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DMM_No</CtrlName>
+		<CtrlText>DMM 번호</CtrlText>
+		<CtrlKOR>DMM 번호</CtrlKOR>
+		<CtrlENG>DMM No</CtrlENG>
+		<CtrlCHN>DMM No</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_INS_No</CtrlName>
+		<CtrlText>Insulate 번호</CtrlText>
+		<CtrlKOR>Insulate 번호</CtrlKOR>
+		<CtrlENG>Insulate No</CtrlENG>
+		<CtrlCHN>Insulate No</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_DAU_No</CtrlName>
+		<CtrlText>DAU 번호</CtrlText>
+		<CtrlKOR>DAU 번호</CtrlKOR>
+		<CtrlENG>DAU No</CtrlENG>
+		<CtrlCHN>DAU No</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_BMS_No</CtrlName>
+		<CtrlText>BMS 번호</CtrlText>
+		<CtrlKOR>BMS 번호</CtrlKOR>
+		<CtrlENG>BMS No</CtrlENG>
+		<CtrlCHN>BMS No</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_MxZ_No</CtrlName>
+		<CtrlText>MxZ 번호</CtrlText>
+		<CtrlKOR>MxZ 번호</CtrlKOR>
+		<CtrlENG>MxZ No</CtrlENG>
+		<CtrlCHN>MxZ No</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_MBT_No</CtrlName>
+		<CtrlText>MBT 번호</CtrlText>
+		<CtrlKOR>MBT 번호</CtrlKOR>
+		<CtrlENG>MBT No</CtrlENG>
+		<CtrlCHN>MBT No</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_MUX_No</CtrlName>
+		<CtrlText>MUX 번호</CtrlText>
+		<CtrlKOR>MUX 번호</CtrlKOR>
+		<CtrlENG>MUX No</CtrlENG>
+		<CtrlCHN>MUX No</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Chamber_No</CtrlName>
+		<CtrlText>Chamber 번호</CtrlText>
+		<CtrlKOR>Chamber 번호</CtrlKOR>
+		<CtrlENG>Chamber No</CtrlENG>
+		<CtrlCHN>Chamber No</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Chiller_No</CtrlName>
+		<CtrlText>Chiller 번호</CtrlText>
+		<CtrlKOR>Chiller 번호</CtrlKOR>
+		<CtrlENG>Chiller No</CtrlENG>
+		<CtrlCHN>Chiller No</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Info_DAQ</CtrlName>
+		<CtrlText>DAQ 등록 정보</CtrlText>
+		<CtrlKOR>DAQ 등록 정보</CtrlKOR>
+		<CtrlENG>DAQ Infomation</CtrlENG>
+		<CtrlCHN>DAQ Infomation</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Info_DMM</CtrlName>
+		<CtrlText>DMM 등록 정보</CtrlText>
+		<CtrlKOR>DMM 등록 정보</CtrlKOR>
+		<CtrlENG>DMM Information</CtrlENG>
+		<CtrlCHN>DMM Information</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Info_Ins</CtrlName>
+		<CtrlText>Insulate 등록 정보</CtrlText>
+		<CtrlKOR>Insulate 등록 정보</CtrlKOR>
+		<CtrlENG>Insulate Information</CtrlENG>
+		<CtrlCHN>Insulate Information</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Info_DAU</CtrlName>
+		<CtrlText>DAU 등록 정보</CtrlText>
+		<CtrlKOR>DAU 등록 정보</CtrlKOR>
+		<CtrlENG>DAU Information</CtrlENG>
+		<CtrlCHN>DAU Information</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Info_BMS</CtrlName>
+		<CtrlText>BMS 등록 정보</CtrlText>
+		<CtrlKOR>BMS 등록 정보</CtrlKOR>
+		<CtrlENG>BMS Information</CtrlENG>
+		<CtrlCHN>BMS Information</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Info_MxZ</CtrlName>
+		<CtrlText>Mxz 등록 정보</CtrlText>
+		<CtrlKOR>Mxz 등록 정보</CtrlKOR>
+		<CtrlENG>Mxz Information</CtrlENG>
+		<CtrlCHN>Mxz Information</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Info_MBT</CtrlName>
+		<CtrlText>MBT 등록 정보</CtrlText>
+		<CtrlKOR>MBT 등록 정보</CtrlKOR>
+		<CtrlENG>MBT Information</CtrlENG>
+		<CtrlCHN>MBT Information</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Info_MUX</CtrlName>
+		<CtrlText>MUX 등록 정보</CtrlText>
+		<CtrlKOR>MUX 등록 정보</CtrlKOR>
+		<CtrlENG>MUX Information</CtrlENG>
+		<CtrlCHN>MUX Information</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Info_Chamber</CtrlName>
+		<CtrlText>Chamber 등록 정보</CtrlText>
+		<CtrlKOR>Chamber 등록 정보</CtrlKOR>
+		<CtrlENG>Chamber Information</CtrlENG>
+		<CtrlCHN>Chamber Information</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Info_Chiller</CtrlName>
+		<CtrlText>Chiller 등록 정보</CtrlText>
+		<CtrlKOR>Chiller 등록 정보</CtrlKOR>
+		<CtrlENG>Chiller Information</CtrlENG>
+		<CtrlCHN>Chiller Information</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Desc_DAQ</CtrlName>
+		<CtrlText>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlText>
+		<CtrlKOR>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlKOR>
+		<CtrlENG>Not selected or no information. Please check the device setting.</CtrlENG>
+		<CtrlCHN>Not selected or no information. Please check the device setting.</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Desc_DMM</CtrlName>
+		<CtrlText>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlText>
+		<CtrlKOR>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlKOR>
+		<CtrlENG>Not selected or no information. Please check the device setting.</CtrlENG>
+		<CtrlCHN>Not selected or no information. Please check the device setting.</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Desc_Ins</CtrlName>
+		<CtrlText>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlText>
+		<CtrlKOR>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlKOR>
+		<CtrlENG>Not selected or no information. Please check the device setting.</CtrlENG>
+		<CtrlCHN>Not selected or no information. Please check the device setting.</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Desc_DAU</CtrlName>
+		<CtrlText>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlText>
+		<CtrlKOR>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlKOR>
+		<CtrlENG>Not selected or no information. Please check the device setting.</CtrlENG>
+		<CtrlCHN>Not selected or no information. Please check the device setting.</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Desc_BMS</CtrlName>
+		<CtrlText>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlText>
+		<CtrlKOR>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlKOR>
+		<CtrlENG>Not selected or no information. Please check the device setting.</CtrlENG>
+		<CtrlCHN>Not selected or no information. Please check the device setting.</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Desc_MxZ</CtrlName>
+		<CtrlText>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlText>
+		<CtrlKOR>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlKOR>
+		<CtrlENG>Not selected or no information. Please check the device setting.</CtrlENG>
+		<CtrlCHN>Not selected or no information. Please check the device setting.</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Desc_MBT</CtrlName>
+		<CtrlText>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlText>
+		<CtrlKOR>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlKOR>
+		<CtrlENG>Not selected or no information. Please check the device setting.</CtrlENG>
+		<CtrlCHN>Not selected or no information. Please check the device setting.</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Desc_MUX</CtrlName>
+		<CtrlText>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlText>
+		<CtrlKOR>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlKOR>
+		<CtrlENG>Not selected or no information. Please check the device setting.</CtrlENG>
+		<CtrlCHN>Not selected or no information. Please check the device setting.</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Desc_Chamber</CtrlName>
+		<CtrlText>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlText>
+		<CtrlKOR>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlKOR>
+		<CtrlENG>Not selected or no information. Please check the device setting.</CtrlENG>
+		<CtrlCHN>Not selected or no information. Please check the device setting.</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Desc_Chiller</CtrlName>
+		<CtrlText>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlText>
+		<CtrlKOR>사용 해제 됐거나 혹은 등록된 정보가 없습니다.
+확인 후 진행하세요.</CtrlKOR>
+		<CtrlENG>Not selected or no information. Please check the device setting.</CtrlENG>
+		<CtrlCHN>Not selected or no information. Please check the device setting.</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Init</CtrlName>
+		<CtrlText>전체 초기화</CtrlText>
+		<CtrlKOR>전체 초기화</CtrlKOR>
+		<CtrlENG>Reset All</CtrlENG>
+		<CtrlCHN>Reset All</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Ok</CtrlName>
+		<CtrlText>전체 저장</CtrlText>
+		<CtrlKOR>전체 저장</CtrlKOR>
+		<CtrlENG>Save All</CtrlENG>
+		<CtrlCHN>Save All</CtrlCHN>
+	</frmSystem_Link>
+	<frmSystem_Link>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Cancel</CtrlName>
+		<CtrlText>닫   기</CtrlText>
+		<CtrlKOR>닫   기</CtrlKOR>
+		<CtrlENG>Close</CtrlENG>
+		<CtrlCHN>Close</CtrlCHN>
+	</frmSystem_Link>
+</Language_Set>

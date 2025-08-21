@@ -1,0 +1,8 @@
+/*버전,버전정보
+시그널,시그널명,주소,시작비트,사이즈,바이트오더(0 Little L & 1 Big B),형식(+ unsigned U & - signed S),팩터,옵셋,최소,최대,유닛,설명,안전상한,안전하한,종료상한,종료하한,코드(코드/이름/설명) */
+
+VERSION,1.0
+
+SIGNAL,CC Control Signal,512,0,32,L,U,0.001,0,0,1,,,,,,,
+SIGNAL,CP Control Signal,513,0,32,L,U,0.1,0,0,1,,,,,,,
+

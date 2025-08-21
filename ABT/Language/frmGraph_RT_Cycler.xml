@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<frmGraph_RT_Cycler>
+		<CtrlType>Form</CtrlType>
+		<CtrlName>frmGraph_RT_Cycler</CtrlName>
+		<CtrlText>ABTProV2 - Realtime Trend Graph (Cycler)</CtrlText>
+		<CtrlKOR>ABTProV2 - Realtime Trend Graph (Cycler)</CtrlKOR>
+		<CtrlENG>ABTProV2 - Realtime Trend Graph (Cycler)</CtrlENG>
+		<CtrlCHN>ABTProV2 - Realtime Trend Graph (Cycler)</CtrlCHN>
+	</frmGraph_RT_Cycler>
+	<frmGraph_RT_Cycler>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Ch_No</CtrlName>
+		<CtrlText>CH : 0 Cycler 실시간 그래프</CtrlText>
+		<CtrlKOR>CH : 0 Cycler 실시간 그래프</CtrlKOR>
+		<CtrlENG>CH : 0 V/I Trend Graph</CtrlENG>
+		<CtrlCHN>CH : 0 V/I Trend Graph</CtrlCHN>
+	</frmGraph_RT_Cycler>
+	<frmGraph_RT_Cycler>
+		<CtrlType>CheckBox</CtrlType>
+		<CtrlName>chb_AutoFit</CtrlName>
+		<CtrlText>Auto Fit</CtrlText>
+		<CtrlKOR>Auto Fit</CtrlKOR>
+		<CtrlENG>Auto Fit</CtrlENG>
+		<CtrlCHN>Auto Fit</CtrlCHN>
+	</frmGraph_RT_Cycler>
+	<frmGraph_RT_Cycler>
+		<CtrlType>CheckBox</CtrlType>
+		<CtrlName>chb_Volt</CtrlName>
+		<CtrlText>Voltage</CtrlText>
+		<CtrlKOR>Voltage</CtrlKOR>
+		<CtrlENG>Voltage</CtrlENG>
+		<CtrlCHN>Voltage</CtrlCHN>
+	</frmGraph_RT_Cycler>
+	<frmGraph_RT_Cycler>
+		<CtrlType>CheckBox</CtrlType>
+		<CtrlName>chb_Curr</CtrlName>
+		<CtrlText>Current</CtrlText>
+		<CtrlKOR>Current</CtrlKOR>
+		<CtrlENG>Current</CtrlENG>
+		<CtrlCHN>Current</CtrlCHN>
+	</frmGraph_RT_Cycler>
+	<frmGraph_RT_Cycler>
+		<CtrlType>CheckBox</CtrlType>
+		<CtrlName>chb_Capa</CtrlName>
+		<CtrlText>Capacity</CtrlText>
+		<CtrlKOR>Capacity</CtrlKOR>
+		<CtrlENG>Capacity</CtrlENG>
+		<CtrlCHN>Capacity</CtrlCHN>
+	</frmGraph_RT_Cycler>
+	<frmGraph_RT_Cycler>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_RangeSet</CtrlName>
+		<CtrlText>Trend Graph Setting</CtrlText>
+		<CtrlKOR>Trend Graph Setting</CtrlKOR>
+		<CtrlENG>Trend Graph Setting</CtrlENG>
+		<CtrlCHN>Trend Graph Setting</CtrlCHN>
+	</frmGraph_RT_Cycler>
+	<frmGraph_RT_Cycler>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_ImgSave</CtrlName>
+		<CtrlText>Save Trend Graph</CtrlText>
+		<CtrlKOR>Save Trend Graph</CtrlKOR>
+		<CtrlENG>Save Trend Graph</CtrlENG>
+		<CtrlCHN>Save Trend Graph</CtrlCHN>
+	</frmGraph_RT_Cycler>
+	<frmGraph_RT_Cycler>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Close</CtrlName>
+		<CtrlText>Close</CtrlText>
+		<CtrlKOR>Close</CtrlKOR>
+		<CtrlENG>Close</CtrlENG>
+		<CtrlCHN>Close</CtrlCHN>
+	</frmGraph_RT_Cycler>
+</Language_Set>

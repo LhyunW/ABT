@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Form</CtrlType>
+		<CtrlName>frmGraph_RT_Cycler_Set</CtrlName>
+		<CtrlText>ABTProV2 - Realtime Trend Graph (ACIA)</CtrlText>
+		<CtrlKOR>ABTProV2 - Realtime Trend Graph (ACIA)</CtrlKOR>
+		<CtrlENG>ABTProV2 - Impedance Graph (ACIA)</CtrlENG>
+		<CtrlCHN>ABTProV2 - Impedance Graph (ACIA)</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Ch_No</CtrlName>
+		<CtrlText>CH : 0 ACIA 실시간 그래프</CtrlText>
+		<CtrlKOR>CH : 0 ACIA 실시간 그래프</CtrlKOR>
+		<CtrlENG>CH : 0 Nyquist/Bode Plot</CtrlENG>
+		<CtrlCHN>CH : 0 Nyquist/Bode Plot</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+	<frmGraph_RT_Cycler_Set>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Close</CtrlName>
+		<CtrlText>Close</CtrlText>
+		<CtrlKOR>Close</CtrlKOR>
+		<CtrlENG>Close</CtrlENG>
+		<CtrlCHN>Close</CtrlCHN>
+	</frmGraph_RT_Cycler_Set>
+</Language_Set>

@@ -1,0 +1,40 @@
+<?xml version="1.0" standalone="yes"?>
+<App_Setting>
+  <Graph_Set_RealTime>
+    <Grid_Use>True</Grid_Use>
+    <Volt_Min>0</Volt_Min>
+    <Volt_Max>0</Volt_Max>
+    <Volt_Color_R>0</Volt_Color_R>
+    <Volt_Color_G>128</Volt_Color_G>
+    <Volt_Color_B>255</Volt_Color_B>
+    <Curr_Min>-24</Curr_Min>
+    <Curr_Max>24</Curr_Max>
+    <Curr_Color_R>255</Curr_Color_R>
+    <Curr_Color_G>128</Curr_Color_G>
+    <Curr_Color_B>64</Curr_Color_B>
+    <Capa_Min>0</Capa_Min>
+    <Capa_Max>20</Capa_Max>
+    <Capa_Color_R>128</Capa_Color_R>
+    <Capa_Color_G>0</Capa_Color_G>
+    <Capa_Color_B>255</Capa_Color_B>
+  </Graph_Set_RealTime>
+  <App_Set_Path>
+    <MDBC_Use>TRUE</MDBC_Use>
+    <MDBC_Path />
+  </App_Set_Path>
+  <Func_Enable_Set>
+    <Enable_Engneer>TRUE</Enable_Engneer>
+    <Enable_CAN>TRUE</Enable_CAN>
+    <Enable_AUX>TRUE</Enable_AUX>
+    <Enable_Insulate>FALSE</Enable_Insulate>
+    <Enable_ACIR>FALSE</Enable_ACIR>
+    <ACIR_Type>0</ACIR_Type>
+    <Safety_Volt_Min>70.4</Safety_Volt_Min>
+    <Safety_Volt_Max>91.3</Safety_Volt_Max>
+    <Safety_Curr_Min>-100</Safety_Curr_Min>
+    <Safety_Curr_Max>100</Safety_Curr_Max>
+  </Func_Enable_Set>
+  <App_Set_Language>
+    <Language>0</Language>
+  </App_Set_Language>
+</App_Setting>

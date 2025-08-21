@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<frmInput_Text>
+		<CtrlType>Form</CtrlType>
+		<CtrlName>frmInput_Text</CtrlName>
+	</frmInput_Text>
+	<frmInput_Text>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Title</CtrlName>
+		<CtrlText>Title 입력 자리</CtrlText>
+		<CtrlKOR>Title 입력 자리</CtrlKOR>
+	</frmInput_Text>
+	<frmInput_Text>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>button2</CtrlName>
+		<CtrlText>확  인</CtrlText>
+		<CtrlKOR>확  인</CtrlKOR>
+		<CtrlENG>OK</CtrlENG>
+		<CtrlCHN>OK</CtrlCHN>
+	</frmInput_Text>
+	<frmInput_Text>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Cancel</CtrlName>
+		<CtrlText>취  소</CtrlText>
+		<CtrlKOR>취  소</CtrlKOR>
+		<CtrlENG>Cancel</CtrlENG>
+		<CtrlCHN>Cancel</CtrlCHN>
+	</frmInput_Text>
+</Language_Set>

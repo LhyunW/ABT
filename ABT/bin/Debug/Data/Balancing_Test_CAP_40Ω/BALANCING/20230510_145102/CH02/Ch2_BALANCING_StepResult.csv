@@ -1,0 +1,2 @@
+﻿Timestamp,Step No,Step,Current Cycle,Total Cycle,Cut_Off Type,Initial Voltage(V),Voltage(V),Current(A),Capacity(Ah),Energy(Wh),Power(W)
+00:00:10:00:000,1,Rest,1,1,Time, 79.512,79.510,0.000,0.000,0.000,0.000,

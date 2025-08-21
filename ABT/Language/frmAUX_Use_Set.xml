@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<frmAUX_Use_Set>
+		<CtrlType>Form</CtrlType>
+		<CtrlName>frmAUX_Use_Set</CtrlName>
+		<CtrlText>ABTProV2 - 외부 전압/온도 조건 설정</CtrlText>
+		<CtrlKOR>ABTProV2 - 외부 전압/온도 조건 설정</CtrlKOR>
+		<CtrlENG>ABTProV2 - AUX setting</CtrlENG>
+		<CtrlCHN>ABTProV2 - AUX setting</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_AUX_File_T</CtrlName>
+		<CtrlText>설정 파일</CtrlText>
+		<CtrlKOR>설정 파일</CtrlKOR>
+		<CtrlENG>AUX setting file</CtrlENG>
+		<CtrlCHN>AUX setting file</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_AUX_Load</CtrlName>
+		<CtrlText>파일 Load</CtrlText>
+		<CtrlKOR>파일 Load</CtrlKOR>
+		<CtrlENG>New file</CtrlENG>
+		<CtrlCHN>New file</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_AUX_Save</CtrlName>
+		<CtrlText>설정 저장</CtrlText>
+		<CtrlKOR>설정 저장</CtrlKOR>
+		<CtrlENG>Save</CtrlENG>
+		<CtrlCHN>Save</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_AUX_Close</CtrlName>
+		<CtrlText>닫  기</CtrlText>
+		<CtrlKOR>닫  기</CtrlKOR>
+		<CtrlENG>Close</CtrlENG>
+		<CtrlCHN>Close</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_AUX_Voltage</CtrlName>
+		<CtrlText>Auxiliary Voltage List</CtrlText>
+		<CtrlKOR>Auxiliary Voltage List</CtrlKOR>
+		<CtrlENG>Auxiliary Voltage List</CtrlENG>
+		<CtrlCHN>Auxiliary Voltage List</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_V_Col_Use</CtrlName>
+		<CtrlText>Use</CtrlText>
+		<CtrlKOR>Use</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_V_Col_No</CtrlName>
+		<CtrlText>No</CtrlText>
+		<CtrlKOR>No</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_V_Col_Name</CtrlName>
+		<CtrlText>Name</CtrlText>
+		<CtrlKOR>Name</CtrlKOR>
+		<CtrlENG>Name</CtrlENG>
+		<CtrlCHN>Name</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_V_Col_Upper</CtrlName>
+		<CtrlText>종료하한</CtrlText>
+		<CtrlKOR>종료하한</CtrlKOR>
+		<CtrlENG>Min.</CtrlENG>
+		<CtrlCHN>Min.</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_V_Col_Lower</CtrlName>
+		<CtrlText>종료상한</CtrlText>
+		<CtrlKOR>종료상한</CtrlKOR>
+		<CtrlENG>Max.</CtrlENG>
+		<CtrlCHN>Max.</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_V_Col_Step</CtrlName>
+		<CtrlText>분기</CtrlText>
+		<CtrlKOR>분기</CtrlKOR>
+		<CtrlENG>Move to</CtrlENG>
+		<CtrlCHN>Move to</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_AUX_Temperature</CtrlName>
+		<CtrlText>Auxiliary Temperature List</CtrlText>
+		<CtrlKOR>Auxiliary Temperature List</CtrlKOR>
+		<CtrlENG>Auxiliary Temperature List</CtrlENG>
+		<CtrlCHN>Auxiliary Temperature List</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_T_Col_Use</CtrlName>
+		<CtrlText>Use</CtrlText>
+		<CtrlKOR>Use</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_T_Col_No</CtrlName>
+		<CtrlText>No</CtrlText>
+		<CtrlKOR>No</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_T_Col_Name</CtrlName>
+		<CtrlText>Name</CtrlText>
+		<CtrlKOR>Name</CtrlKOR>
+		<CtrlENG>Name</CtrlENG>
+		<CtrlCHN>Name</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_T_Col_Upper</CtrlName>
+		<CtrlText>종료하한</CtrlText>
+		<CtrlKOR>종료하한</CtrlKOR>
+		<CtrlENG>Min.</CtrlENG>
+		<CtrlCHN>Min.</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_T_Col_Lower</CtrlName>
+		<CtrlText>종료상한</CtrlText>
+		<CtrlKOR>종료상한</CtrlKOR>
+		<CtrlENG>Max.</CtrlENG>
+		<CtrlCHN>Max.</CtrlCHN>
+	</frmAUX_Use_Set>
+	<frmAUX_Use_Set>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_T_Col_Step</CtrlName>
+		<CtrlText>분기</CtrlText>
+		<CtrlKOR>분기</CtrlKOR>
+		<CtrlENG>Move to</CtrlENG>
+		<CtrlCHN>Move to</CtrlCHN>
+	</frmAUX_Use_Set>
+</Language_Set>

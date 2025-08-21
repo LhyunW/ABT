@@ -1,0 +1,2 @@
+﻿Timestamp,Step No,Step,Voltage(V),Current(A),Capacity(Ah),Energy(Wh),Power(W),Temp(℃)
+00:00:10:00:000,1,Rest,79.510,0.000,0.000,0.000,0.000,999.99

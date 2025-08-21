@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" standalone="yes"?>
+<System_Setting>
+	<Set_Use>
+		<Use_BD>FALSE</Use_BD>
+		<USE_DAQ>FALSE</USE_DAQ>
+		<USE_DMM>FALSE</USE_DMM>
+		<USE_Insulate>FALSE</USE_Insulate>
+		<USE_DAU>FALSE</USE_DAU>
+		<USE_BMS>FALSE</USE_BMS>
+		<USE_MCZ>FALSE</USE_MCZ>
+		<USE_MBT>FALSE</USE_MBT>
+	<USE_Chamber>FALSE</USE_Chamber>
+		<USE_Chiller>FALSE</USE_Chiller>
+	</Set_Use>
+	
+	<Set_BD>
+		<BD_Use>FALSE</BD_Use>
+		<BD_No></BD_No>
+		<BD_Type></BD_Type>
+		<BD_CH_Cnt></BD_CH_Cnt>
+		<BD_IP></BD_IP>
+		<BD_TCP_Port></BD_TCP_Port>
+		<BD_COM_Port></BD_COM_Port>
+	</Set_BD>
+	
+	<Set_DAQ>
+		<DAQ_Use>FALSE</DAQ_Use>
+		<DAQ_No></DAQ_No>
+		<DAQ_ComType></DAQ_ComType>
+		<DAQ_IP></DAQ_IP>
+		<DAQ_TCP_Port></DAQ_TCP_Port>
+		<DAQ_COM_Port></DAQ_COM_Port>
+	</Set_DAQ>
+		
+	<Set_DMM>
+		<DMM_Use>FALSE</DMM_Use>
+		<DMM_No></DMM_No>
+		<DMM_ComType></DMM_ComType>
+		<DMM_IP></DMM_IP>
+		<DMM_TCP_Port></DMM_TCP_Port>
+		<DMM_COM_Port></DMM_COM_Port>
+	</Set_DMM>
+
+	<Set_Insulate>
+		<Ins_Use>FALSE</Ins_Use>
+		<Ins_No></Ins_No>
+		<Ins_IP></Ins_IP>
+		<Ins_TCP_Port></Ins_TCP_Port>
+	</Set_Insulate>
+	
+	<Set_DAU>
+		<DAU_Use>FALSE</DAU_Use>
+		<DAU_No></DAU_No>
+		<DAU_IP></DAU_IP>
+		<DAU_Port></DAU_Port>
+	</Set_DAU>
+	
+	<Set_BMS>
+		<BMS_Use>FALSE</BMS_Use>
+		<BMS_No></BMS_No>
+		<BMS_Protocol></BMS_Protocol>
+		<BMS_ComType></BMS_ComType>
+		<BMS_IP></BMS_IP>
+		<BMS_TCP_Port></BMS_TCP_Port>
+		<BMS_COM_Port></BMS_COM_Port>
+	</Set_BMS>
+	
+	<Set_MCZ>
+		<MCZ_Use>FALSE</MCZ_Use>
+		<MCZ_No></MCZ_No>
+		<MCZ_Com_Port></MCZ_Com_Port>
+	</Set_MCZ>
+	
+	<Set_MBT>
+		<MBT_Use>FALSE</MBT_Use>
+		<MBT_No></MBT_No>
+		<MBT_IP></MBT_IP>
+		<MBT_Port></MBT_Port>
+	</Set_MBT>
+
+	<Set_MUX>
+		<MUX_Use>FALSE</MUX_Use>
+		<MUX_No></MUX_No>
+		<MUX_IP></MUX_IP>
+		<MUX_Port></MUX_Port>
+		<MUX_CH></MUX_CH>
+	</Set_MUX>
+
+	<Set_Chamber>
+		<Chamber_Use>FALSE</Chamber_Use>
+		<Chamber_No></Chamber_No>
+		<Chamber_ComType></Chamber_ComType>
+		<Chamber_IP></Chamber_IP>
+		<Chamber_TCP_Port></Chamber_TCP_Port>
+		<Chamber_COM_Port></Chamber_COM_Port>
+	</Set_Chamber>
+
+	<Set_Chiller>
+		<Chiller_Use>FALSE</Chiller_Use>
+		<Chiller_No></Chiller_No>
+		<Chiller_ComType></Chiller_ComType>
+		<Chiller_IP></Chiller_IP>
+		<Chiller_TCP_Port></Chiller_TCP_Port>
+		<Chiller_COM_Port></Chiller_COM_Port>
+	</Set_Chiller>
+</System_Setting>

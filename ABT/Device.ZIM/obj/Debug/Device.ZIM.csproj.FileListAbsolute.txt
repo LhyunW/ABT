@@ -1,0 +1,78 @@
+F:\SM_Git_Repositories\software-zlog-sm\src\Device.ZIM\bin\Debug\ZiveLab.Device.ZIM.dll
+F:\SM_Git_Repositories\software-zlog-sm\src\Device.ZIM\bin\Debug\ZiveLab.Device.ZIM.pdb
+F:\SM_Git_Repositories\software-zlog-sm\src\Device.ZIM\obj\Debug\ZiveLab.Device.ZIM.dll
+F:\SM_Git_Repositories\software-zlog-sm\src\Device.ZIM\obj\Debug\ZiveLab.Device.ZIM.pdb
+F:\SM_Git_Repositories\software-zlog-sm\src\Device.ZIM\bin\Debug\MathNet.Numerics.xml
+F:\SM_Git_Repositories\software-zlog-sm\src\Device.ZIM\bin\Debug\MathNet.Numerics.dll
+C:\Users\박상언\documents\visual studio 2017\Projects\MBT1000_PC\Device.ZIM\obj\Debug\Device.ZIM.csproj.CoreCompileInputs.cache
+C:\Users\박상언\documents\visual studio 2017\Projects\MBT1000_PC\Device.ZIM\obj\Debug\Device.ZIM.csproj.CopyComplete
+C:\Users\박상언\documents\visual studio 2017\Projects\MBT1000_PC\Device.ZIM\bin\Debug\MinTech.Device.ZIM.dll
+C:\Users\박상언\documents\visual studio 2017\Projects\MBT1000_PC\Device.ZIM\bin\Debug\MinTech.Device.ZIM.pdb
+C:\Users\박상언\documents\visual studio 2017\Projects\MBT1000_PC\Device.ZIM\obj\Debug\MinTech.Device.ZIM.dll
+C:\Users\박상언\documents\visual studio 2017\Projects\MBT1000_PC\Device.ZIM\obj\Debug\MinTech.Device.ZIM.pdb
+C:\Users\박상언\documents\visual studio 2017\Projects\MBT1000_PC\Device.ZIM\obj\Debug\Device.ZIM.csprojAssemblyReference.cache
+E:\Work\MinTech\BDS2.0\BDSv2Zero\BDSv2Zero\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.dll
+E:\Work\MinTech\BDS2.0\BDSv2Zero\BDSv2Zero\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.pdb
+E:\Work\MinTech\BDS2.0\BDSv2Zero\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CoreCompileInputs.cache
+E:\Work\MinTech\BDS2.0\BDSv2Zero\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CopyComplete
+E:\Work\MinTech\BDS2.0\BDSv2Zero\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.dll
+E:\Work\MinTech\BDS2.0\BDSv2Zero\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.pdb
+C:\Work\BDS2Zero\BDSv2Zero\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.dll
+C:\Work\BDS2Zero\BDSv2Zero\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.pdb
+C:\Work\BDS2Zero\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CoreCompileInputs.cache
+C:\Work\BDS2Zero\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CopyComplete
+C:\Work\BDS2Zero\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.dll
+C:\Work\BDS2Zero\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.pdb
+E:\Work\MinTech\BDS2.0\BDSv2Zero\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csprojAssemblyReference.cache
+C:\Work\BDS2.1\BDSv2Zero\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.dll
+C:\Work\BDS2.1\BDSv2Zero\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.pdb
+C:\Work\BDS2.1\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CoreCompileInputs.cache
+C:\Work\BDS2.1\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CopyComplete
+C:\Work\BDS2.1\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.dll
+C:\Work\BDS2.1\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.pdb
+E:\Work\MinTech\BDS2.1\BDSv2Zero\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.dll
+E:\Work\MinTech\BDS2.1\BDSv2Zero\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.pdb
+E:\Work\MinTech\BDS2.1\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CoreCompileInputs.cache
+E:\Work\MinTech\BDS2.1\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CopyComplete
+E:\Work\MinTech\BDS2.1\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.dll
+E:\Work\MinTech\BDS2.1\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.pdb
+C:\Work\BDS2.1\BDSv2Zero\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csprojAssemblyReference.cache
+E:\Work\MinTech\BDS2.12Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.dll
+E:\Work\MinTech\BDS2.12Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.pdb
+E:\Work\MinTech\BDS2.12Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csprojAssemblyReference.cache
+E:\Work\MinTech\BDS2.12Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CoreCompileInputs.cache
+E:\Work\MinTech\BDS2.12Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CopyComplete
+E:\Work\MinTech\BDS2.12Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.dll
+E:\Work\MinTech\BDS2.12Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.pdb
+E:\Work\MinTech\BDS2.1_2Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.dll
+E:\Work\MinTech\BDS2.1_2Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.pdb
+E:\Work\MinTech\BDS2.1_2Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CoreCompileInputs.cache
+E:\Work\MinTech\BDS2.1_2Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CopyComplete
+E:\Work\MinTech\BDS2.1_2Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.dll
+E:\Work\MinTech\BDS2.1_2Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.pdb
+E:\Work\MinTech\BDS2.1_2ch_AgingTest\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.dll
+E:\Work\MinTech\BDS2.1_2ch_AgingTest\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.pdb
+E:\Work\MinTech\BDS2.1_2ch_AgingTest\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csprojAssemblyReference.cache
+E:\Work\MinTech\BDS2.1_2ch_AgingTest\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CoreCompileInputs.cache
+E:\Work\MinTech\BDS2.1_2ch_AgingTest\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CopyComplete
+E:\Work\MinTech\BDS2.1_2ch_AgingTest\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.dll
+E:\Work\MinTech\BDS2.1_2ch_AgingTest\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.pdb
+C:\Work\BDS2.1_2Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.dll
+C:\Work\BDS2.1_2Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\bin\Debug\MinTech.Device.ZIM.pdb
+C:\Work\BDS2.1_2Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csprojAssemblyReference.cache
+C:\Work\BDS2.1_2Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CoreCompileInputs.cache
+C:\Work\BDS2.1_2Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\Device.ZIM.csproj.CopyComplete
+C:\Work\BDS2.1_2Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.dll
+C:\Work\BDS2.1_2Ch\BDSv2Zero2Ch\BDSv2Zero\Device.ZIM\obj\Debug\MinTech.Device.ZIM.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\Device.ZIM\obj\Debug\Device.ZIM.csproj.CoreCompileInputs.cache
+C:\Work\ABT\SourceCode\ABT\ABT\Device.ZIM\bin\Debug\MinTech.Device.ZIM.dll
+C:\Work\ABT\SourceCode\ABT\ABT\Device.ZIM\bin\Debug\MinTech.Device.ZIM.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\Device.ZIM\obj\Debug\MinTech.Device.ZIM.dll
+C:\Work\ABT\SourceCode\ABT\ABT\Device.ZIM\obj\Debug\MinTech.Device.ZIM.pdb
+C:\Work\ABT\SourceCode\ABT\ABT\Device.ZIM\obj\Debug\Device.ZIM.csprojAssemblyReference.cache
+D:\source\ABT\ABT_20230515\ABT\Device.ZIM\bin\Debug\MinTech.Device.ZIM.dll
+D:\source\ABT\ABT_20230515\ABT\Device.ZIM\bin\Debug\MinTech.Device.ZIM.pdb
+D:\source\ABT\ABT_20230515\ABT\Device.ZIM\obj\Debug\Device.ZIM.csproj.AssemblyReference.cache
+D:\source\ABT\ABT_20230515\ABT\Device.ZIM\obj\Debug\Device.ZIM.csproj.CoreCompileInputs.cache
+D:\source\ABT\ABT_20230515\ABT\Device.ZIM\obj\Debug\MinTech.Device.ZIM.dll
+D:\source\ABT\ABT_20230515\ABT\Device.ZIM\obj\Debug\MinTech.Device.ZIM.pdb

@@ -1,0 +1,707 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Mainframe>
+		<CtrlType>Form</CtrlType>
+		<CtrlName>Mainframe</CtrlName>
+		<CtrlText>ABTProV2 [V1.0.0.0, R11.22] - Mintech</CtrlText>
+		<CtrlKOR>ABTProV2 [V1.0.0.0, R11.22] - Mintech</CtrlKOR>
+		<CtrlENG>ABTProV2 [V1.0.0.0, R11.22] - Mintech</CtrlENG>
+		<CtrlCHN>ABTProV2 [V1.0.0.0, R11.22] - Mintech</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_File</CtrlName>
+		<CtrlText>File (&amp;F)</CtrlText>
+		<CtrlKOR>File (&amp;F)</CtrlKOR>
+		<CtrlENG>File (&amp;F)</CtrlENG>
+		<CtrlCHN>File (&amp;F)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_File_Board_Save</CtrlName>
+		<CtrlText>제어 보드 상태 저장</CtrlText>
+		<CtrlKOR>제어 보드 상태 저장</CtrlKOR>
+		<CtrlENG>Save</CtrlENG>
+		<CtrlCHN>Save</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_File_Screen_Save</CtrlName>
+		<CtrlText>화면 저장</CtrlText>
+		<CtrlKOR>화면 저장</CtrlKOR>
+		<CtrlENG>Capture Screen</CtrlENG>
+		<CtrlCHN>Capture Screen</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_File_Exit</CtrlName>
+		<CtrlText>Quit (&amp;Q)</CtrlText>
+		<CtrlKOR>Quit (&amp;Q)</CtrlKOR>
+		<CtrlENG>Quit (&amp;Q)</CtrlENG>
+		<CtrlCHN>Quit (&amp;Q)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Edit</CtrlName>
+		<CtrlText>Edit</CtrlText>
+		<CtrlKOR>Edit</CtrlKOR>
+		<CtrlENG>Edit</CtrlENG>
+		<CtrlCHN>Edit</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Edit_Sel_All</CtrlName>
+		<CtrlText>전체 선택</CtrlText>
+		<CtrlKOR>전체 선택</CtrlKOR>
+		<CtrlENG>Select All</CtrlENG>
+		<CtrlCHN>Select All</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Edit_Copy</CtrlName>
+		<CtrlText>복사</CtrlText>
+		<CtrlKOR>복사</CtrlKOR>
+		<CtrlENG>Copy</CtrlENG>
+		<CtrlCHN>Copy</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control</CtrlName>
+		<CtrlText>Control</CtrlText>
+		<CtrlKOR>Control</CtrlKOR>
+		<CtrlENG>Control</CtrlENG>
+		<CtrlCHN>Control</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Start</CtrlName>
+		<CtrlText>작업 시작</CtrlText>
+		<CtrlKOR>작업 시작</CtrlKOR>
+		<CtrlENG>Start</CtrlENG>
+		<CtrlCHN>Start</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Stop</CtrlName>
+		<CtrlText>작업 종료</CtrlText>
+		<CtrlKOR>작업 종료</CtrlKOR>
+		<CtrlENG>Stop</CtrlENG>
+		<CtrlCHN>Stop</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Reserve</CtrlName>
+		<CtrlText>Reserve Schedule</CtrlText>
+		<CtrlKOR>작업 예약</CtrlKOR>
+		<CtrlENG>Reserve</CtrlENG>
+		<CtrlCHN>Reserve</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Pause</CtrlName>
+		<CtrlText>Pause Schedule</CtrlText>
+		<CtrlKOR>작업 정지</CtrlKOR>
+		<CtrlENG>Stop</CtrlENG>
+		<CtrlCHN>Stop</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Pause_Now</CtrlName>
+		<CtrlText>Pause Schedule</CtrlText>
+		<CtrlKOR>즉시 정지</CtrlKOR>
+		<CtrlENG>Stop Immediately</CtrlENG>
+		<CtrlCHN>Stop Immediately</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Pause_Step</CtrlName>
+		<CtrlText>Pause after step is completed</CtrlText>
+		<CtrlKOR>현 Step 완료후 정지</CtrlKOR>
+		<CtrlENG>Stop after step is completed</CtrlENG>
+		<CtrlCHN>Stop after step is completed</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Pause_Cycle</CtrlName>
+		<CtrlText>Pause after cycle is completed</CtrlText>
+		<CtrlKOR>현 Cycle 완료후 정지</CtrlKOR>
+		<CtrlENG>Stop after cycle is completed</CtrlENG>
+		<CtrlCHN>Stop after cycle is completed</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Pause_Cycle_Loop</CtrlName>
+		<CtrlText>Pause cycle loop is completed</CtrlText>
+		<CtrlKOR>현 Cycle loop 완료후 정지</CtrlKOR>
+		<CtrlENG>Stop after loop is completed</CtrlENG>
+		<CtrlCHN>Stop after loop is completed</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Pause_ETC</CtrlName>
+		<CtrlText>기타</CtrlText>
+		<CtrlKOR>기타</CtrlKOR>
+		<CtrlENG>기타</CtrlENG>
+		<CtrlCHN>기타</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Pause_Cancel</CtrlName>
+		<CtrlText>Cancel pause</CtrlText>
+		<CtrlKOR>Cancel pause</CtrlKOR>
+		<CtrlENG>Cancel pause</CtrlENG>
+		<CtrlCHN>Cancel pause</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Resume</CtrlName>
+		<CtrlText>Resume schedule</CtrlText>
+		<CtrlKOR>Resume schedule</CtrlKOR>
+		<CtrlENG>Resume schedule</CtrlENG>
+		<CtrlCHN>Resume schedule</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Next_Step</CtrlName>
+		<CtrlText>다음 Step</CtrlText>
+		<CtrlKOR>다음 Step</CtrlKOR>
+		<CtrlENG>Next Step</CtrlENG>
+		<CtrlCHN>Next Step</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Move_Step</CtrlName>
+		<CtrlText>Move step</CtrlText>
+		<CtrlKOR>Move step</CtrlKOR>
+		<CtrlENG>Move step</CtrlENG>
+		<CtrlCHN>Move step</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Reset</CtrlName>
+		<CtrlText>Reset channel</CtrlText>
+		<CtrlKOR>Reset channel</CtrlKOR>
+		<CtrlENG>Reset channel</CtrlENG>
+		<CtrlCHN>Reset channel</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Schedule</CtrlName>
+		<CtrlText>스케줄 보기</CtrlText>
+		<CtrlKOR>스케줄 보기</CtrlKOR>
+		<CtrlENG>Schedule Viewer</CtrlENG>
+		<CtrlCHN>Schedule Viewer</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Graph</CtrlName>
+		<CtrlText>실시간 그래프 [V/I/Q]</CtrlText>
+		<CtrlKOR>실시간 그래프 [V/I/Q]</CtrlKOR>
+		<CtrlENG>VI Trend Graph [V/I/Q]</CtrlENG>
+		<CtrlCHN>VI Trend Graph [V/I/Q]</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Control_Nyquist</CtrlName>
+		<CtrlText>실시간 그래프 [Z]</CtrlText>
+		<CtrlKOR>실시간 그래프 [Z]</CtrlKOR>
+		<CtrlENG>Nyquist/Bode Plot [Z]</CtrlENG>
+		<CtrlCHN>Nyquist/Bode Plot [Z]</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Setting</CtrlName>
+		<CtrlText>Setting</CtrlText>
+		<CtrlKOR>Setting</CtrlKOR>
+		<CtrlENG>Setting</CtrlENG>
+		<CtrlCHN>Setting</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Setting_System</CtrlName>
+		<CtrlText>System</CtrlText>
+		<CtrlKOR>System</CtrlKOR>
+		<CtrlENG>System</CtrlENG>
+		<CtrlCHN>System</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Setting_Mapping</CtrlName>
+		<CtrlText>Device Mapping</CtrlText>
+		<CtrlKOR>Device Mapping</CtrlKOR>
+		<CtrlENG>Device mapping</CtrlENG>
+		<CtrlCHN>Device mapping</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Setting_User</CtrlName>
+		<CtrlText>사용자 Option</CtrlText>
+		<CtrlKOR>사용자 Option</CtrlKOR>
+		<CtrlENG>Option</CtrlENG>
+		<CtrlCHN>Option</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Setting_Code</CtrlName>
+		<CtrlText>Channel Code 설정</CtrlText>
+		<CtrlKOR>Channel Code 설정</CtrlKOR>
+		<CtrlENG>Channel code setting</CtrlENG>
+		<CtrlCHN>Channel code setting</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Setting_Parallel</CtrlName>
+		<CtrlText>병렬 모드 설정</CtrlText>
+		<CtrlKOR>병렬 모드 설정</CtrlKOR>
+		<CtrlENG>Parellel mode setting</CtrlENG>
+		<CtrlCHN>Parellel mode setting</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Setting_AUX</CtrlName>
+		<CtrlText>External Setting (AUX)</CtrlText>
+		<CtrlKOR>External Setting (AUX)</CtrlKOR>
+		<CtrlENG>External setting (AUX)</CtrlENG>
+		<CtrlCHN>External setting (AUX)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Schedule</CtrlName>
+		<CtrlText>Schedule</CtrlText>
+		<CtrlKOR>Schedule</CtrlKOR>
+		<CtrlENG>Schedule</CtrlENG>
+		<CtrlCHN>Schedule</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Schedule_Manage</CtrlName>
+		<CtrlText>Manage schedule</CtrlText>
+		<CtrlKOR>Manage schedule</CtrlKOR>
+		<CtrlENG>Manage schedule</CtrlENG>
+		<CtrlCHN>Manage schedule</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Schedule_Data_Manage</CtrlName>
+		<CtrlText>작업 완료 Data 관리</CtrlText>
+		<CtrlKOR>작업 완료 Data 관리</CtrlKOR>
+		<CtrlENG>Data manager</CtrlENG>
+		<CtrlCHN>Data manager</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Schedule_Data_Recover</CtrlName>
+		<CtrlText>손실 Data 복구</CtrlText>
+		<CtrlKOR>손실 Data 복구</CtrlKOR>
+		<CtrlENG>Restore data</CtrlENG>
+		<CtrlCHN>Restore data</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Schedule_Network_Check</CtrlName>
+		<CtrlText>Network checking</CtrlText>
+		<CtrlKOR>Network checking</CtrlKOR>
+		<CtrlENG>Network checking</CtrlENG>
+		<CtrlCHN>Network checking</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_View</CtrlName>
+		<CtrlText>View</CtrlText>
+		<CtrlKOR>View</CtrlKOR>
+		<CtrlENG>View</CtrlENG>
+		<CtrlCHN>View</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_View_Result</CtrlName>
+		<CtrlText>Result data</CtrlText>
+		<CtrlKOR>Result data</CtrlKOR>
+		<CtrlENG>Result data</CtrlENG>
+		<CtrlCHN>Result data</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_View_Schedule</CtrlName>
+		<CtrlText>Schedule checking</CtrlText>
+		<CtrlKOR>Schedule checking</CtrlKOR>
+		<CtrlENG>Schedule checking</CtrlENG>
+		<CtrlCHN>Schedule checking</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_View_Log_Work</CtrlName>
+		<CtrlText>Working log</CtrlText>
+		<CtrlKOR>Working log</CtrlKOR>
+		<CtrlENG>Working log</CtrlENG>
+		<CtrlCHN>Working log</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_View_Log_System</CtrlName>
+		<CtrlText>System log</CtrlText>
+		<CtrlKOR>System log</CtrlKOR>
+		<CtrlENG>System log</CtrlENG>
+		<CtrlCHN>System log</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_View_Log_Device</CtrlName>
+		<CtrlText>Device log</CtrlText>
+		<CtrlKOR>Device log</CtrlKOR>
+		<CtrlENG>Device log</CtrlENG>
+		<CtrlCHN>Device log</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_View_Reserve</CtrlName>
+		<CtrlText>Reserved schedule checking</CtrlText>
+		<CtrlKOR>Reserved schedule checking</CtrlKOR>
+		<CtrlENG>Reserved schedule checking</CtrlENG>
+		<CtrlCHN>Reserved schedule checking</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_View_Connection</CtrlName>
+		<CtrlText>Connection log</CtrlText>
+		<CtrlKOR>Connection log</CtrlKOR>
+		<CtrlENG>Connection log</CtrlENG>
+		<CtrlCHN>Connection log</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Language</CtrlName>
+		<CtrlText>Language</CtrlText>
+		<CtrlKOR>Language</CtrlKOR>
+		<CtrlENG>Language</CtrlENG>
+		<CtrlCHN>Language</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Language_Kor</CtrlName>
+		<CtrlText>한국어</CtrlText>
+		<CtrlKOR>한국어</CtrlKOR>
+		<CtrlENG>Korean</CtrlENG>
+		<CtrlCHN>Korean</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Language_Eng</CtrlName>
+		<CtrlText>English</CtrlText>
+		<CtrlKOR>English</CtrlKOR>
+		<CtrlENG>English</CtrlENG>
+		<CtrlCHN>English</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Help</CtrlName>
+		<CtrlText>Help</CtrlText>
+		<CtrlKOR>Help</CtrlKOR>
+		<CtrlENG>Help</CtrlENG>
+		<CtrlCHN>Help</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Help_Folder</CtrlName>
+		<CtrlText>Setup folder</CtrlText>
+		<CtrlKOR>Setup folder</CtrlKOR>
+		<CtrlENG>Setup folder</CtrlENG>
+		<CtrlCHN>Setup folder</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>ToolStripMenuItem</CtrlType>
+		<CtrlName>mn_Help_About</CtrlName>
+		<CtrlText>Program info.</CtrlText>
+		<CtrlKOR>Program info.</CtrlKOR>
+		<CtrlENG>Program info.</CtrlENG>
+		<CtrlCHN>Program info.</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grp_Ch_Info</CtrlName>
+		<CtrlText>채널 상세 정보</CtrlText>
+		<CtrlKOR>채널 상세 정보</CtrlKOR>
+		<CtrlENG>Channel information</CtrlENG>
+		<CtrlCHN>Channel information</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grp_Ch_Info_Work</CtrlName>
+		<CtrlText>Step 정보</CtrlText>
+		<CtrlKOR>Step 정보</CtrlKOR>
+		<CtrlENG>Step information</CtrlENG>
+		<CtrlCHN>Step information</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_Type</CtrlName>
+		<CtrlText>작업 Type</CtrlText>
+		<CtrlKOR>작업 Type</CtrlKOR>
+		<CtrlENG>Type</CtrlENG>
+		<CtrlCHN>Type</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_Code</CtrlName>
+		<CtrlText>상태 Code</CtrlText>
+		<CtrlKOR>상태 Code</CtrlKOR>
+		<CtrlENG>Status</CtrlENG>
+		<CtrlCHN>Status</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_S_Time</CtrlName>
+		<CtrlText>Step 소요 시간</CtrlText>
+		<CtrlKOR>Step 소요 시간</CtrlKOR>
+		<CtrlENG>Step time</CtrlENG>
+		<CtrlCHN>Step time</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_T_Time</CtrlName>
+		<CtrlText>전체 소요 시간</CtrlText>
+		<CtrlKOR>전체 소요 시간</CtrlKOR>
+		<CtrlENG>Total time</CtrlENG>
+		<CtrlCHN>Total time</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_C_Cycle</CtrlName>
+		<CtrlText>현재 Cycle</CtrlText>
+		<CtrlKOR>현재 Cycle</CtrlKOR>
+		<CtrlENG>Current Cycle</CtrlENG>
+		<CtrlCHN>Current Cycle</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_T_Cycle</CtrlName>
+		<CtrlText>전체 Cycle</CtrlText>
+		<CtrlKOR>전체 Cycle</CtrlKOR>
+		<CtrlENG>Total Cycle</CtrlENG>
+		<CtrlCHN>Total Cycle</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_C_Step</CtrlName>
+		<CtrlText>현재 Step</CtrlText>
+		<CtrlKOR>현재 Step</CtrlKOR>
+		<CtrlENG>Current Step</CtrlENG>
+		<CtrlCHN>Current Step</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_T_Step</CtrlName>
+		<CtrlText>전체 Step</CtrlText>
+		<CtrlKOR>전체 Step</CtrlKOR>
+		<CtrlENG>Total Step</CtrlENG>
+		<CtrlCHN>Total Step</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grp_Ch_Info_Data</CtrlName>
+		<CtrlText>동작 정보</CtrlText>
+		<CtrlKOR>동작 정보</CtrlKOR>
+		<CtrlENG>Measured values</CtrlENG>
+		<CtrlCHN>Measured values</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_Volt</CtrlName>
+		<CtrlText>전압 (V)</CtrlText>
+		<CtrlKOR>전압 (V)</CtrlKOR>
+		<CtrlENG>Voltage (V)</CtrlENG>
+		<CtrlCHN>Voltage (V)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_Curr</CtrlName>
+		<CtrlText>전류 (A)</CtrlText>
+		<CtrlKOR>전류 (A)</CtrlKOR>
+		<CtrlENG>Current (A)</CtrlENG>
+		<CtrlCHN>Current (A)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_Capa</CtrlName>
+		<CtrlText>용량 (Ah)</CtrlText>
+		<CtrlKOR>용량 (Ah)</CtrlKOR>
+		<CtrlENG>Capacity (Ah)</CtrlENG>
+		<CtrlCHN>Capacity (Ah)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_C_Capa</CtrlName>
+		<CtrlText>전체 충전 용량 (Ah)</CtrlText>
+		<CtrlKOR>전체 충전 용량 (Ah)</CtrlKOR>
+		<CtrlENG>Total charged capacity (Ah)</CtrlENG>
+		<CtrlCHN>Total charged capacity (Ah)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_D_Capa</CtrlName>
+		<CtrlText>전체 방전 용량 (Ah)</CtrlText>
+		<CtrlKOR>전체 방전 용량 (Ah)</CtrlKOR>
+		<CtrlENG>Total discharged capacity (Ah)</CtrlENG>
+		<CtrlCHN>Total discharged capacity (Ah)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_Energy</CtrlName>
+		<CtrlText>Energy (Wh)</CtrlText>
+		<CtrlKOR>Energy (Wh)</CtrlKOR>
+		<CtrlENG>Energy (Wh)</CtrlENG>
+		<CtrlCHN>Energy (Wh)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_C_Energy</CtrlName>
+		<CtrlText>전체 충전 Energy (Wh)</CtrlText>
+		<CtrlKOR>전체 충전 Energy (Wh)</CtrlKOR>
+		<CtrlENG>Total charged Energy (Wh)</CtrlENG>
+		<CtrlCHN>Total charged Energy (Wh)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_D_Energy</CtrlName>
+		<CtrlText>전체 방전 Energy (Wh)</CtrlText>
+		<CtrlKOR>전체 방전 Energy (Wh)</CtrlKOR>
+		<CtrlENG>Total discharged Energy (Wh)</CtrlENG>
+		<CtrlCHN>Total discharged Energy (Wh)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_Power</CtrlName>
+		<CtrlText>Power (W)</CtrlText>
+		<CtrlKOR>Power (W)</CtrlKOR>
+		<CtrlENG>Power (W)</CtrlENG>
+		<CtrlCHN>Power (W)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_Temperature</CtrlName>
+		<CtrlText>온도 (℃)</CtrlText>
+		<CtrlKOR>온도 (℃)</CtrlKOR>
+		<CtrlENG>Temperature (℃)</CtrlENG>
+		<CtrlCHN>Temperature (℃)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_Freq</CtrlName>
+		<CtrlText>주파수 (㎐)</CtrlText>
+		<CtrlKOR>주파수 (㎐)</CtrlKOR>
+		<CtrlENG>Frequency (㎐)</CtrlENG>
+		<CtrlCHN>Frequency (㎐)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_RE</CtrlName>
+		<CtrlText>RE (mΩ)</CtrlText>
+		<CtrlKOR>RE (mΩ)</CtrlKOR>
+		<CtrlENG>RE (mΩ)</CtrlENG>
+		<CtrlCHN>RE (mΩ)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_IM</CtrlName>
+		<CtrlText>IM (mΩ)</CtrlText>
+		<CtrlKOR>IM (mΩ)</CtrlKOR>
+		<CtrlENG>IM (mΩ)</CtrlENG>
+		<CtrlCHN>IM (mΩ)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_RS</CtrlName>
+		<CtrlText>Rs (mΩ)</CtrlText>
+		<CtrlKOR>Rs (mΩ)</CtrlKOR>
+		<CtrlENG>Rs (mΩ)</CtrlENG>
+		<CtrlCHN>Rs (mΩ)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_T_CH_RCT</CtrlName>
+		<CtrlText>Rct (mΩ)</CtrlText>
+		<CtrlKOR>Rct (mΩ)</CtrlKOR>
+		<CtrlENG>Rct (mΩ)</CtrlENG>
+		<CtrlCHN>Rct (mΩ)</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grp_chcontrol</CtrlName>
+		<CtrlText>채널 제어</CtrlText>
+		<CtrlKOR>채널 제어</CtrlKOR>
+		<CtrlENG>Channel control</CtrlENG>
+		<CtrlCHN>Channel control</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_CH_Work_Start</CtrlName>
+		<CtrlText>작업 시작</CtrlText>
+		<CtrlKOR>작업 시작</CtrlKOR>
+		<CtrlENG>Start Schedule</CtrlENG>
+		<CtrlCHN>Start Schedule</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_CH_Work_End</CtrlName>
+		<CtrlText>작업 중단</CtrlText>
+		<CtrlKOR>작업 중단</CtrlKOR>
+		<CtrlENG>Stop Schedule</CtrlENG>
+		<CtrlCHN>Stop Schedule</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_CH_Work_Pause</CtrlName>
+		<CtrlText>Pause schedule</CtrlText>
+		<CtrlKOR>Pause schedule</CtrlKOR>
+		<CtrlENG>Pause schedule</CtrlENG>
+		<CtrlCHN>Pause schedule</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_CH_Work_Reserve</CtrlName>
+		<CtrlText>Reserved schedule</CtrlText>
+		<CtrlKOR>Reserved schedule</CtrlKOR>
+		<CtrlENG>Reserved schedule</CtrlENG>
+		<CtrlCHN>Reserved schedule</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_CH_Work_Schedule</CtrlName>
+		<CtrlText>스케줄 보기</CtrlText>
+		<CtrlKOR>스케줄 보기</CtrlKOR>
+		<CtrlENG>Schedule viewer</CtrlENG>
+		<CtrlCHN>Schedule viewer</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_CH_Change_Scehdule</CtrlName>
+		<CtrlText>Change schedule</CtrlText>
+		<CtrlKOR>Change schedule</CtrlKOR>
+		<CtrlENG>Change schedule</CtrlENG>
+		<CtrlCHN>Change schedule</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_CH_Next_Step</CtrlName>
+		<CtrlText>다음 Step</CtrlText>
+		<CtrlKOR>다음 Step</CtrlKOR>
+		<CtrlENG>Next Step</CtrlENG>
+		<CtrlCHN>Next Step</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_CH_Graph_RT_Cycler</CtrlName>
+		<CtrlText>실시간 그래프 [V/I/Q]</CtrlText>
+		<CtrlKOR>실시간 그래프 [V/I/Q]</CtrlKOR>
+		<CtrlENG>VI Graph [V/I/Q]</CtrlENG>
+		<CtrlCHN>VI Graph [V/I/Q]</CtrlCHN>
+	</Mainframe>
+	<Mainframe>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_CH_Graph_RT_ACIA</CtrlName>
+		<CtrlText>실시간 그래프 [Z]</CtrlText>
+		<CtrlKOR>실시간 그래프 [Z]</CtrlKOR>
+		<CtrlENG>Nyquist/Bode Plot [Z]</CtrlENG>
+		<CtrlCHN>Nyquist/Bode Plot [Z]</CtrlCHN>
+	</Mainframe>
+</Language_Set>

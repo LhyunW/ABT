@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<frmEMG_Msg>
+		<CtrlType>Form</CtrlType>
+		<CtrlName>frmEMG_Msg</CtrlName>
+		<CtrlText>ABT - 비상 정지 작업 확인</CtrlText>
+		<CtrlKOR>ABT - 비상 정지 작업 확인</CtrlKOR>
+		<CtrlENG>ABTProV2 - Emergency Stop</CtrlENG>
+		<CtrlCHN>ABTProV2 - Emergency Stop</CtrlCHN>
+	</frmEMG_Msg>
+	<frmEMG_Msg>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Text</CtrlName>
+		<CtrlText>비상정지(Emergency)를 진행 하시겠습니까?</CtrlText>
+		<CtrlKOR>비상정지(Emergency)를 진행 하시겠습니까?</CtrlKOR>
+		<CtrlENG>Do you want to proceed 'Emergency Stop'?</CtrlENG>
+		<CtrlCHN>Do you want to proceed 'Emergency Stop'?</CtrlCHN>
+	</frmEMG_Msg>
+	<frmEMG_Msg>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Accept</CtrlName>
+		<CtrlText>비상 정지</CtrlText>
+		<CtrlKOR>비상 정지</CtrlKOR>
+		<CtrlENG>OK [Stop]</CtrlENG>
+		<CtrlCHN>OK [STop]</CtrlCHN>
+	</frmEMG_Msg>
+	<frmEMG_Msg>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Cancel</CtrlName>
+		<CtrlText>취소</CtrlText>
+		<CtrlKOR>취소</CtrlKOR>
+		<CtrlENG>Cancel</CtrlENG>
+		<CtrlCHN>Cancel</CtrlCHN>
+	</frmEMG_Msg>
+</Language_Set>

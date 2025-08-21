@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" standalone="yes"?>
+<System_Link>
+	<Link_Info>
+		<Use>FALSE</Use>
+		<No>-1</No>
+		<BD_No></BD_No>
+		<BD_CH></BD_CH>
+		<DAQ_No></DAQ_No>
+		<DMM_No></DMM_No>
+		<Insulate_No></Insulate_No>
+		<DAU_No></DAU_No>
+		<BMS_No></BMS_No>
+		<MCZ_No></MCZ_No>
+		<MBT_No></MBT_No>
+		<MUX_No></MUX_No>
+		<MUX_CH></MUX_CH>
+	<Chamber_No></Chamber_No>
+		<Chiller_No></Chiller_No>
+	</Link_Info>
+</System_Link>

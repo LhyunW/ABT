@@ -1,0 +1,37 @@
+<?xml version="1.0" standalone="yes"?>
+<System_Link>
+  <Link_Info>
+    <Use>True</Use>
+    <No>0</No>
+    <BD_No>0</BD_No>
+    <BD_CH>0</BD_CH>
+    <DAQ_No>-1</DAQ_No>
+    <DMM_No>-1</DMM_No>
+    <Insulate_No>-1</Insulate_No>
+    <DAU_No>-1</DAU_No>
+    <BMS_No>-1</BMS_No>
+    <MCZ_No>-1</MCZ_No>
+    <MBT_No>0</MBT_No>
+    <MUX_No>-1</MUX_No>
+    <MUX_CH>-1</MUX_CH>
+	<Chamber_No>-1</Chamber_No>
+	<Chiller_No>-1</Chiller_No>
+  </Link_Info>
+  <Link_Info>
+    <Use>False</Use>
+    <No>1</No>
+    <BD_No>0</BD_No>
+    <BD_CH>1</BD_CH>
+    <DAQ_No>-1</DAQ_No>
+    <DMM_No>-1</DMM_No>
+    <Insulate_No>-1</Insulate_No>
+    <DAU_No>-1</DAU_No>
+    <BMS_No>-1</BMS_No>
+    <MCZ_No>-1</MCZ_No>
+    <MBT_No>0</MBT_No>
+    <MUX_No>-1</MUX_No>
+    <MUX_CH>-1</MUX_CH>
+	<Chamber_No>-1</Chamber_No>
+	<Chiller_No>-1</Chiller_No>
+  </Link_Info>
+</System_Link>

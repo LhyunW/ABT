@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Language_Set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<frmRecipe_List>
+		<CtrlType>Form</CtrlType>
+		<CtrlName>frmRecipe_List</CtrlName>
+		<CtrlText>ABTProV2 - 공정 진행 Recipe 선택</CtrlText>
+		<CtrlKOR>ABTProV2 - 공정 진행 Recipe 선택</CtrlKOR>
+		<CtrlENG>ABTProV2 - Test Schedule Selection</CtrlENG>
+		<CtrlCHN>ABTProV2 - Test Schedule Selection</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Sel_Recipe_Title</CtrlName>
+		<CtrlText>     작업명</CtrlText>
+		<CtrlKOR>     작업명</CtrlKOR>
+		<CtrlENG>     Work Name</CtrlENG>
+		<CtrlCHN>     Work Name</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_File_Set_Info</CtrlName>
+		<CtrlText>     로그 파일명 생성 규칙 설정</CtrlText>
+		<CtrlKOR>     로그 파일명 생성 규칙 설정</CtrlKOR>
+		<CtrlENG>     Logfile Naming Rule</CtrlENG>
+		<CtrlCHN>     Logfile Naming Rule</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_User_Input_Title</CtrlName>
+		<CtrlText>     사용자 입력</CtrlText>
+		<CtrlKOR>     사용자 입력</CtrlKOR>
+		<CtrlENG>     User Input</CtrlENG>
+		<CtrlCHN>     User Input</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>CheckBox</CtrlType>
+		<CtrlName>chb_File_Use_Work</CtrlName>
+		<CtrlText>작업명</CtrlText>
+		<CtrlKOR>작업명</CtrlKOR>
+		<CtrlENG>Work Name</CtrlENG>
+		<CtrlCHN>Work Name</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>CheckBox</CtrlType>
+		<CtrlName>chb_File_Use_Sche</CtrlName>
+		<CtrlText>스케줄명</CtrlText>
+		<CtrlKOR>스케줄명</CtrlKOR>
+		<CtrlENG>Schedule Name</CtrlENG>
+		<CtrlCHN>Schedule Name</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>CheckBox</CtrlType>
+		<CtrlName>chb_File_Use_UserInput</CtrlName>
+		<CtrlText>사용자 입력</CtrlText>
+		<CtrlKOR>사용자 입력</CtrlKOR>
+		<CtrlENG>Input Text</CtrlENG>
+		<CtrlCHN>Input Text</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>CheckBox</CtrlType>
+		<CtrlName>chb_File_Use_Time</CtrlName>
+		<CtrlText>시작 시간</CtrlText>
+		<CtrlKOR>시작 시간</CtrlKOR>
+		<CtrlENG>Timestamp</CtrlENG>
+		<CtrlCHN>Timestamp</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>Label</CtrlType>
+		<CtrlName>lb_Sel_Schedule_Title</CtrlName>
+		<CtrlText>     선택 스케줄</CtrlText>
+		<CtrlKOR>     선택 스케줄</CtrlKOR>
+		<CtrlENG>     Schedule Name</CtrlENG>
+		<CtrlCHN>     Schedule Name</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Sel_Ok</CtrlName>
+		<CtrlText>확인</CtrlText>
+		<CtrlKOR>확인</CtrlKOR>
+		<CtrlENG>OK [Start]</CtrlENG>
+		<CtrlCHN>OK [Start]</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>Button</CtrlType>
+		<CtrlName>bt_Sel_Cancel</CtrlName>
+		<CtrlText>닫기</CtrlText>
+		<CtrlKOR>닫기</CtrlKOR>
+		<CtrlENG>Cancel</CtrlENG>
+		<CtrlCHN>Cancel</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Group</CtrlName>
+		<CtrlText>그룹 목록</CtrlText>
+		<CtrlKOR>그룹 목록</CtrlKOR>
+		<CtrlENG>Group List</CtrlENG>
+		<CtrlCHN>Group List</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Grb_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Grb_Name</CtrlName>
+		<CtrlText>그룹 이름</CtrlText>
+		<CtrlKOR>그룹 이름</CtrlKOR>
+		<CtrlENG>Group Name</CtrlENG>
+		<CtrlCHN>Group Name</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Schedule</CtrlName>
+		<CtrlText>스케줄 목록</CtrlText>
+		<CtrlKOR>스케줄 목록</CtrlKOR>
+		<CtrlENG>Schedule List</CtrlENG>
+		<CtrlCHN>Schedule List</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Sch_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Sch_Name</CtrlName>
+		<CtrlText>스케줄 이름</CtrlText>
+		<CtrlKOR>스케줄 이름</CtrlKOR>
+		<CtrlENG>Schedule Name</CtrlENG>
+		<CtrlCHN>Schedule Name</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Detail</CtrlName>
+		<CtrlText>스케줄 상세 정보</CtrlText>
+		<CtrlKOR>스케줄 상세 정보</CtrlKOR>
+		<CtrlENG>Schedule Information</CtrlENG>
+		<CtrlCHN>Schedule Information</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Detail_Safty</CtrlName>
+		<CtrlText>안전 조건</CtrlText>
+		<CtrlKOR>안전 조건</CtrlKOR>
+		<CtrlENG>Safety Condition</CtrlENG>
+		<CtrlCHN>Safety Condition</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Safty_Use</CtrlName>
+		<CtrlText>사용 유무</CtrlText>
+		<CtrlKOR>사용 유무</CtrlKOR>
+		<CtrlENG>Use</CtrlENG>
+		<CtrlCHN>Use</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Safty_Type</CtrlName>
+		<CtrlText>조건 종류</CtrlText>
+		<CtrlKOR>조건 종류</CtrlKOR>
+		<CtrlENG>Type</CtrlENG>
+		<CtrlCHN>Type</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Safty_Min</CtrlName>
+		<CtrlText>최소</CtrlText>
+		<CtrlKOR>최소</CtrlKOR>
+		<CtrlENG>Min.</CtrlENG>
+		<CtrlCHN>Min.</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Safty_Max</CtrlName>
+		<CtrlText>최대</CtrlText>
+		<CtrlKOR>최대</CtrlKOR>
+		<CtrlENG>Max.</CtrlENG>
+		<CtrlCHN>Max.</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ListView</CtrlType>
+		<CtrlName>lv_Recipe_Safty</CtrlName>
+		<CtrlText>Row00,1. 전압 (V)</CtrlText>
+		<CtrlKOR>Row00,1. 전압 (V)</CtrlKOR>
+		<CtrlENG>Row00,1. Voltage (V)</CtrlENG>
+		<CtrlCHN>Row00,1. Voltage (V)</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ListView</CtrlType>
+		<CtrlName>lv_Recipe_Safty</CtrlName>
+		<CtrlText>Row01,2. 전류 (A)</CtrlText>
+		<CtrlKOR>Row01,2. 전류 (A)</CtrlKOR>
+		<CtrlENG>Row01,2. Current (A)</CtrlENG>
+		<CtrlCHN>Row01,2. Current (A)</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ListView</CtrlType>
+		<CtrlName>lv_Recipe_Safty</CtrlName>
+		<CtrlText>Row02,3. Chamber 온도 (℃)</CtrlText>
+		<CtrlKOR>Row02,3. Chamber 온도 (℃)</CtrlKOR>
+		<CtrlENG>Row02,3. Chamber Temperature (℃)</CtrlENG>
+		<CtrlCHN>Row02,3. Chamber Temperature (℃)</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ListView</CtrlType>
+		<CtrlName>lv_Recipe_Safty</CtrlName>
+		<CtrlText>Row03,4. Chiller 온도 (℃)</CtrlText>
+		<CtrlKOR>Row03,4. Chiller 온도 (℃)</CtrlKOR>
+		<CtrlENG>Row03,4. Chiller Temperature (℃)</CtrlENG>
+		<CtrlCHN>Row03,4. Chiller Temperature (℃)</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ListView</CtrlType>
+		<CtrlName>lv_Recipe_Safty</CtrlName>
+		<CtrlText>Row04,5. DAQ - 전압 (V)</CtrlText>
+		<CtrlKOR>Row04,5. DAQ - 전압 (V)</CtrlKOR>
+		<CtrlENG>Row04,5. DAQ - Voltage (V)</CtrlENG>
+		<CtrlCHN>Row04,5. DAQ - Voltage (V)</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ListView</CtrlType>
+		<CtrlName>lv_Recipe_Safty</CtrlName>
+		<CtrlText>Row05,6. DAQ - 온도 (℃)</CtrlText>
+		<CtrlKOR>Row05,6. DAQ - 온도 (℃)</CtrlKOR>
+		<CtrlENG>Row05,6. DAQ - Temperature (℃)</CtrlENG>
+		<CtrlCHN>Row05,6. DAQ - Temperature (℃)</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ListView</CtrlType>
+		<CtrlName>lv_Recipe_Safty</CtrlName>
+		<CtrlText>Row06,7. BMS - SOC (%)</CtrlText>
+		<CtrlKOR>Row06,7. BMS - SOC (%)</CtrlKOR>
+		<CtrlENG>Row06,7. BMS - SOC (%)</CtrlENG>
+		<CtrlCHN>Row06,7. BMS - SOC (%)</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ListView</CtrlType>
+		<CtrlName>lv_Recipe_Safty</CtrlName>
+		<CtrlText>Row07,8. BMS - 전압 (V)</CtrlText>
+		<CtrlKOR>Row07,8. BMS - 전압 (V)</CtrlKOR>
+		<CtrlENG>Row07,8. BMS - Voltage (V)</CtrlENG>
+		<CtrlCHN>Row07,8. BMS - Voltage (V)</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ListView</CtrlType>
+		<CtrlName>lv_Recipe_Safty</CtrlName>
+		<CtrlText>Row08,9. BMS - 온도 (℃)</CtrlText>
+		<CtrlKOR>Row08,9. BMS - 온도 (℃)</CtrlKOR>
+		<CtrlENG>Row08,9. BMS - Temperature (℃)</CtrlENG>
+		<CtrlCHN>Row08,9. BMS - Temperature (℃)</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>GroupBox</CtrlType>
+		<CtrlName>grb_Detail_Step</CtrlName>
+		<CtrlText>시험 Step 정보</CtrlText>
+		<CtrlKOR>시험 Step 정보</CtrlKOR>
+		<CtrlENG>Step Information</CtrlENG>
+		<CtrlCHN>Step Information</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Step_No</CtrlName>
+		<CtrlText>번호</CtrlText>
+		<CtrlKOR>번호</CtrlKOR>
+		<CtrlENG>No</CtrlENG>
+		<CtrlCHN>No</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Step_Type</CtrlName>
+		<CtrlText>Type</CtrlText>
+		<CtrlKOR>Type</CtrlKOR>
+		<CtrlENG>Type</CtrlENG>
+		<CtrlCHN>Type</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Step_Mode</CtrlName>
+		<CtrlText>Mode</CtrlText>
+		<CtrlKOR>Mode</CtrlKOR>
+		<CtrlENG>Mode</CtrlENG>
+		<CtrlCHN>Mode</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Step_Cond</CtrlName>
+		<CtrlText>공정 조건</CtrlText>
+		<CtrlKOR>공정 조건</CtrlKOR>
+		<CtrlENG>Operating</CtrlENG>
+		<CtrlCHN>Operating</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Step_CutOff</CtrlName>
+		<CtrlText>종료 조건</CtrlText>
+		<CtrlKOR>종료 조건</CtrlKOR>
+		<CtrlENG>Cut-Off</CtrlENG>
+		<CtrlCHN>Cut-Off</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Step_Logging</CtrlName>
+		<CtrlText>기록 조건</CtrlText>
+		<CtrlKOR>기록 조건</CtrlKOR>
+		<CtrlENG>Logging</CtrlENG>
+		<CtrlCHN>Logging</CtrlCHN>
+	</frmRecipe_List>
+	<frmRecipe_List>
+		<CtrlType>ColumnHeader</CtrlType>
+		<CtrlName>lv_Header_Step_Move</CtrlName>
+		<CtrlText>Cut-Off Move Step</CtrlText>
+		<CtrlKOR>Cut-Off Move Step</CtrlKOR>
+		<CtrlENG>Move to</CtrlENG>
+		<CtrlCHN>Move to</CtrlCHN>
+	</frmRecipe_List>
+</Language_Set>
